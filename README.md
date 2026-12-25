@@ -1,0 +1,24 @@
+# TrainerHub
+
+**Way beyond basic cheats.** A fast, standalone **1.2 MB** Windows companion suite for single-player & private co-op PC games — with built-in **GitHub Releases auto-updating** and 1-click official mod loader installers.
+
+- **Website & Pricing:** https://coolpepper100.github.io/TrainerHub/
+- **Download Latest Release:** https://github.com/Coolpepper100/TrainerHub/releases/latest
+
+---
+
+## Included Games (8 Live-Verified Companions)
+
+- **Monster Hunter Wilds** — Artian 5-Slot Reinforcement Roll Editor, live 775 Item & 737 Jewel Spawner, 1-click Meta Kits, God Mode / Infinite Stamina / Max Sharpness / Infinite Pouch Consumables / 100% Crit / Damage Mult, Live Monster HP & Overlay, and 1-click REFramework installer.
+- **Baldur's Gate 3** — Save-persistent Custom Gear & Enchantment Forge, 6 Act-scaled Meta Build Kits, 1-click Camp Buffs, Bulk Inventory Cleaner, full Party/Stats/Spells/Feats/Approval editor, and 1-click Script Extender installer.
+- **Valheim** — Live 3D Holographic Blueprint Placer, Flatten Earth terrain tool, Path of Valheiman & Beyond suites, Boss & Trader map pins, No-Cost Build, Fly/God/Ghost, and 1-click BepInEx Bridge installer.
+- **Divinity: Original Sin 2 DE** — Custom Gear Forge (Armor, Shields & 2H weapons with Life Steal/Cleave/Rune slots), Realistic vs God-Roll full gear sets, level-scaled Build Skill Presets, Inventory Cleaner, and 1-click Script Extender setup.
+- **Balatro** — Pure-Lovely Run Builder (zero Steamodded required), 239-Joker catalog, 1-click Viral Combos, exact Deck & Card Forge (Rank/Suit/Enhancement/Edition/Seal), and 1-click Lovely installer.
+- **The Elder Scrolls V: Skyrim (LE / SE / AE)** — Live `.esm`/`.esp` plugin & mod scanner, Dual-Enchantment Gear Forge, 6 tiered Build Kits, 1-click Shout Unlocker, 18 Skills editor, and zero-breakage console bridge.
+- **Monster Hunter Stories 2** — Visual 3×3 Monstie Gene Grid Editor, Encrypted Save Editor with automatic backups, Auto-Find memory scanner, and Zenny/EXP multipliers.
+- **Slay the Spire 2** — F8 in-game overlay, God Mode, One-Hit Kill, Infinite Energy/Stars, Free Shop, Card/Relic/Potion Spawner, and Unlock All Characters & Ascensions.
+
+---
+
+## Single-Player & Private Co-op Only
+TrainerHub is strictly built for single-player and private co-op play. It never targets competitive multiplayer titles and never bypasses anti-cheat systems. Official community mod loaders (REFramework, Norbyte's Script Extender, Lovely, BepInEx) are downloaded straight from their original authors' official GitHub releases.

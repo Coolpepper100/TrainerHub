@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TrainerHub — Terms, Privacy &amp; Refund Policy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .legal-wrap { max-width: 820px; margin: 48px auto 80px; padding: 0 24px; }
+    .legal-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 28px 30px; margin-bottom: 22px; }
+    .legal-card h2 { font-family: 'Space Grotesk', sans-serif; color: var(--gold); margin: 0 0 12px; font-size: 1.35rem; }
+    .legal-card p, .legal-card li { color: var(--muted); font-size: 0.94rem; line-height: 1.65; }
+    .legal-card strong { color: var(--text); }
+    .back-link { display: inline-flex; align-items: center; gap: 6px; color: var(--gold); font-weight: 600; margin-bottom: 20px; }
+  </style>
+</head>
+<body>
+  <div class="bg-glow"></div>
+  <div class="legal-wrap">
+    <a class="back-link" href="index.html">← Back to TrainerHub</a>
+    <h1 style="font-size:2.2rem; text-align:left; margin:0 0 8px;">Legal, Privacy &amp; Refunds</h1>
+    <p style="color:var(--muted); margin:0 0 28px;">Last updated: 2026 • TrainerHub Desktop Companion Suite</p>
+
+    <section class="legal-card" id="terms">
+      <h2>Terms of Service</h2>
+      <p><strong>Intended Use:</strong> TrainerHub is a standalone Windows companion and creative modding utility designed strictly for <strong>single-player, offline, and private co-op PC games</strong>. TrainerHub does not support competitive multiplayer titles and does not bypass or disable anti-cheat systems.</p>
+      <p><strong>License Grant:</strong> Each TrainerHub Pro license key (Monthly or Lifetime) grants a personal, non-transferable license for up to <strong>3 Windows PCs</strong> owned by the purchaser. License keys may be deactivated from inside the app to transfer an activation slot to a new PC.</p>
+      <p><strong>Third-Party Mod Loaders:</strong> Official open-source community loaders (such as REFramework, Norbyte's Script Extender, Lovely, and BepInEx) are downloaded directly from their original authors' official GitHub releases and remain governed by their respective licenses. TrainerHub is not affiliated with or endorsed by any game publisher.</p>
+    </section>
+
+    <section class="legal-card" id="refunds">
+      <h2>14-Day Refund Policy</h2>
+      <p>We want you to be happy with TrainerHub Pro. If you experience a technical issue we cannot resolve, or if TrainerHub Pro does not work as described on your system, contact us within <strong>14 days of purchase</strong> with your Lemon Squeezy order number and we will issue a full refund.</p>
+      <p>Monthly subscriptions can be cancelled anytime in one click through your Lemon Squeezy customer portal; you keep Pro access through the end of your current billing cycle.</p>
+    </section>
+
+    <section class="legal-card" id="privacy">
+      <h2>Privacy Policy</h2>
+      <p><strong>Zero Tracking or Telemetry:</strong> TrainerHub collects no gameplay telemetry, analytics, ads, or personal files from your PC.</p>
+      <p><strong>Payments &amp; Licensing:</strong> All payments, invoices, and taxes are processed securely by our Merchant of Record, <strong>Lemon Squeezy</strong>. When activating a Pro key, TrainerHub sends only your license key and your computer name to Lemon Squeezy's license API (`api.lemonsqueezy.com`) to verify activation limits, and stores an encrypted local cache via Windows DPAPI for offline play.</p>
+    </section>
+
+    <section class="legal-card" id="support">
+      <h2>Support &amp; Contact</h2>
+      <p>Need help with a license key, game update, or refund request?</p>
+      <ul>
+        <li><strong>Email:</strong> <span id="legal-email">support via GitHub Issues</span></li>
+        <li><strong>GitHub Issues &amp; Releases:</strong> <a id="legal-gh" style="color:var(--gold)" href="https://github.com/Coolpepper100/TrainerHub/issues">github.com/Coolpepper100/TrainerHub/issues</a></li>
+      </ul>
+    </section>
+  </div>
+  <script src="config.js"></script>
+  <script>
+    (function () {
+      var cfg = window.TRAINERHUB_CONFIG || {};
+      if (cfg.supportEmail) {
+        var el = document.getElementById("legal-email");
+        el.innerHTML = '<a style="color:var(--gold)" href="mailto:' + cfg.supportEmail + '">' + cfg.supportEmail + '</a>';
+      }
+      if (cfg.githubRepoUrl) {
+        var gh = document.getElementById("legal-gh");
+        gh.href = cfg.githubRepoUrl + "/issues";
+        gh.textContent = cfg.githubRepoUrl.replace(/^https?:\/\//, "") + "/issues";
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,358 @@
+(function () {
+  const cfg = window.TRAINERHUB_CONFIG || {};
+
+  const GAMES = [
+    {
+      id: "mhwilds",
+      title: "Monster Hunter Wilds",
+      genre: "RPG",
+      steamId: "2246340",
+      accent: "#e07c48",
+      tagline: "Artian 5-Slot Roll Editor • 737 Jewels • REFramework Bridge",
+      desc: "Skip 200 hours of Artian savescumming. Edit all 5 reinforcement rolls, spawn 775 items & 737 decorations, toggle God Mode / Max Sharpness / 100% Crit, and track Live Monster HP.",
+      chips: [
+        { text: "PRO: Artian Roll Editor", pro: true },
+        { text: "PRO: Meta Jewel Kits", pro: true },
+        { text: "Live Monster HP", pro: false },
+        { text: "1-Click REFramework", pro: false }
+      ]
+    },
+    {
+      id: "bg3",
+      title: "Baldur's Gate 3",
+      genre: "RPG",
+      steamId: "1086940",
+      accent: "#da6052",
+      tagline: "Persistent Gear Forge • Act-Scaled Builds • Camp Buffs",
+      desc: "Forge save-persistent custom weapons & armor, apply 6 Act-scaled meta Build Kits, cast full Camp Buffs in 1 click, bulk-clean bags safely, and edit stats, spells, feats & approval.",
+      chips: [
+        { text: "PRO: Custom Gear Forge", pro: true },
+        { text: "PRO: 6 Meta Build Kits", pro: true },
+        { text: "1-Click Camp Buffs", pro: false },
+        { text: "1-Click SE Installer", pro: false }
+      ]
+    },
+    {
+      id: "valheim",
+      title: "Valheim",
+      genre: "Survival",
+      steamId: "892970",
+      accent: "#58b2e8",
+      tagline: "3D Hologram Blueprints • Flatten Earth • BepInEx Bridge",
+      desc: "Preview and place entire fortresses with live 3D shift/rotate holograms, flatten mountain peaks in 1 click, reveal Boss/Trader map pins, plus Path of Valheiman & Beyond suites.",
+      chips: [
+        { text: "PRO: 3D Blueprints", pro: true },
+        { text: "PRO: Flatten Earth", pro: true },
+        { text: "No-Cost Build & Fly", pro: false },
+        { text: "Boss & Trader Pins", pro: false }
+      ]
+    },
+    {
+      id: "dos2",
+      title: "Divinity: Original Sin 2 DE",
+      genre: "RPG",
+      steamId: "435150",
+      accent: "#bc86ee",
+      tagline: "Custom Gear Forge • Realistic vs God-Roll • Build Kits",
+      desc: "Forge custom-rolled armor, shields & 2H weapons with Life Steal, Cleave & bonus skills, spawn level-scaled Realistic or God-Roll gear sets, learn level-filtered skills, and clean inventory.",
+      chips: [
+        { text: "PRO: Custom Gear Forge", pro: true },
+        { text: "PRO: Full Build Sets", pro: true },
+        { text: "Inventory Cleaner", pro: false },
+        { text: "Script Extender", pro: false }
+      ]
+    },
+    {
+      id: "balatro",
+      title: "Balatro",
+      genre: "Roguelike",
+      steamId: "2379780",
+      accent: "#f05a65",
+      tagline: "239-Joker Forge • Viral Combos • Exact Deck Builder",
+      desc: "Build dream naneinf runs in seconds. Spawn Polychrome Red-Seal Steel/Glass Kings, trigger 1-click viral Joker combos (Blueprint + Baron + Mime), edit money/ante, and unlock all stakes.",
+      chips: [
+        { text: "PRO: Deck & Card Forge", pro: true },
+        { text: "PRO: Viral Combos", pro: true },
+        { text: "239-Joker Catalog", pro: false },
+        { text: "Zero Steamodded", pro: false }
+      ]
+    },
+    {
+      id: "skyrim",
+      title: "The Elder Scrolls V: Skyrim",
+      genre: "RPG",
+      steamId: "489830",
+      accent: "#7ec4f2",
+      tagline: "Live ESM/ESP Mod Scanner • Dual-Enchant Forge • LE/SE/AE",
+      desc: "Zero-breakage engine that parses Skyrim.esm, DLCs & installed mods live. Forge dual-enchanted Daedric gear, apply 6 tiered Build Kits, unlock all 16 iconic Shouts, and fast-travel anywhere.",
+      chips: [
+        { text: "PRO: Dual-Enchant Forge", pro: true },
+        { text: "PRO: 6 Build Kits", pro: true },
+        { text: "Live Mod Scanner", pro: false },
+        { text: "LE + SE + AE", pro: false }
+      ]
+    },
+    {
+      id: "mhs2",
+      title: "Monster Hunter Stories 2",
+      genre: "RPG",
+      steamId: "1277400",
+      accent: "#7ccc76",
+      tagline: "3x3 Monstie Gene Grid Editor • Encrypted Save Editor",
+      desc: "Design perfect bingo-stacked Monsties with a visual 3x3 Gene Grid Editor, edit encrypted saves with automatic backups, multiply Zenny/EXP, and lock combat values live.",
+      chips: [
+        { text: "PRO: 3x3 Gene Grid", pro: true },
+        { text: "PRO: Save Editor", pro: true },
+        { text: "Auto-Find Scanner", pro: false },
+        { text: "Value Lock", pro: false }
+      ]
+    },
+    {
+      id: "sts2",
+      title: "Slay the Spire 2",
+      genre: "Roguelike",
+      steamId: "2868840",
+      accent: "#e8b248",
+      tagline: "F8 In-Game Overlay • Card & Relic Spawner • Unlock All",
+      desc: "God Mode, One-Hit Kill, Infinite Energy & Stars, Free Shop, instant Card/Relic/Potion Spawner, and 1-click Unlock All Characters & Ascensions inside a clean F8 overlay.",
+      chips: [
+        { text: "F8 Overlay", pro: false },
+        { text: "Card & Relic Spawner", pro: false },
+        { text: "Unlock All", pro: false },
+        { text: "1-Click Toggle", pro: false }
+      ]
+    }
+  ];
+
+  const SPOTLIGHTS = [
+    {
+      tab: "MH Wilds — Artian Forge",
+      badge: "PRO CREATIVE TOOL",
+      title: "Stop Savescumming Artian Weapons.",
+      desc: "Read your crafted Artian weapons straight out of your MH Wilds Equipment Box and dial in all 5 reinforcement rolls — Attack, Affinity, Element, or Sharpness EX — in 3 seconds flat.",
+      bullets: [
+        "Direct REFramework native bridge — zero memory-offset crashes",
+        "1-Click Meta Presets: 4x Attack + 1x Sharpness, 5x Pure Attack, 4x Element EX",
+        "Live 775 Item Box + 737 Decoration / Jewel spawner & 1-click Meta Jewel Pack",
+        "Solo/Private QoL: God Mode, Max Sharpness, Infinite Consumables & Live Monster HP"
+      ],
+      mockTitle: "Artian Forge  •  Connected to MH Wilds",
+      rows: [
+        { left: "Box #42  |  Long Sword (Lv 5/5)", right: "ARTIAN", green: false },
+        { left: "Reinforce Slots 1–4", right: "Attack Boost EX", green: false },
+        { left: "Reinforce Slot 5", right: "Sharpness Boost EX", green: false },
+        { left: "Status: Apply Rolls", right: "LIVE VERIFIED", green: true }
+      ]
+    },
+    {
+      tab: "Valheim — 3D Blueprints",
+      badge: "PRO CREATIVE TOOL",
+      title: "Drop Entire Fortresses with Live 3D Holograms.",
+      desc: "Preview full community blueprints as crisp glowing 3D holograms in your world, nudge X/Y/Z and rotate in real time, flatten mountain peaks with Flatten Earth, and build instantly.",
+      bullets: [
+        "Interactive 3D holographic placement preview before committing pieces",
+        "1-Click Flatten Earth terrain tool for instant clean build pads",
+        "Full Path of Valheiman Ascendancy & Beyond mod suite integration",
+        "Boss & Trader map pin reveal, No-Cost Build, Fly, God & Ghost"
+      ],
+      mockTitle: "Valheim Bridge  •  127.0.0.1:47777",
+      rows: [
+        { left: "Blueprint: Nordic_Mead_Hall.blueprint", right: "1,420 pcs", green: false },
+        { left: "Hologram Transform", right: "Rot 90°  |  Y +0.5m", green: false },
+        { left: "Terrain Tool: Flatten Earth", right: "Radius 24m", green: false },
+        { left: "BepInEx Bridge Sync", right: "CONNECTED", green: true }
+      ]
+    },
+    {
+      tab: "BG3 & DOS2 — Gear Forges",
+      badge: "PRO CREATIVE TOOL",
+      title: "Custom Enchanted Gear & Act-Scaled Meta Builds.",
+      desc: "Craft custom weapons and armor with save-persistent bonuses, granted spells, and Realistic Act-Scaled caps so you stay balanced — or flip God-Roll mode whenever you want.",
+      bullets: [
+        "BG3: Persistent equip listener activates custom armor/ring/weapon perks on equip",
+        "BG3: 6 Act-Aware Build Kits (Smite Paladin, TB Monk, Gloomstalker, Storm Sorc, Throwzerker, Light Cleric)",
+        "DOS2: Custom Gear Forge with 2H Life Steal/Cleave, Rune Slots & Realistic vs God-Roll Sets",
+        "1-Click Camp Buffs, Bulk Inventory Cleaner (protects Equipped & Quest items) & 1-Click SE Setup"
+      ],
+      mockTitle: "BG3 Gear Forge  •  Script Extender v6",
+      rows: [
+        { left: "Base: Greatsword (2H)  •  Realistic (Lv 5)", right: "+2 Enchant", green: false },
+        { left: "Elemental Strike", right: "+1d6 Radiant", green: false },
+        { left: "Wearer Perks", right: "Crit -1  •  Misty Step", green: false },
+        { left: "Save Persistence", right: "AUTO-SYNCED", green: true }
+      ]
+    },
+    {
+      tab: "Balatro — Deck & Joker Forge",
+      badge: "PRO CREATIVE TOOL",
+      title: "Craft Viral naneinf Decks in 2 Clicks.",
+      desc: "Works on vanilla and modded Balatro with zero Steamodded dependency. Spawn exact Polychrome Red-Seal Steel Kings, duplicate Negative Blueprints, or fire 1-click viral combos.",
+      bullets: [
+        "Live catalog of all 239 Jokers, Tarots, Planets, Spectrals & Vouchers",
+        "1-Click Viral Combos: Baron + Mime, Triboulet + Sock & Buskin, Perkeo Observatory",
+        "Exact Card Forge: pick Rank, Suit, Enhancement, Edition & Seal — or upgrade whole deck",
+        "1-Click Lovely Injector downloader & full Profile / Stake Unlocker"
+      ],
+      mockTitle: "Balatro Run Builder  •  Lovely Bridge",
+      rows: [
+        { left: "Card Forge: King of Spades", right: "Polychrome • Red Seal", green: false },
+        { left: "Enhancement: Steel Card", right: "Add x10 to Deck", green: false },
+        { left: "Combo: Blueprint + Brainstorm + Baron + Mime", right: "NEGATIVE", green: false },
+        { left: "Run State: Ante 1  •  $99,999", right: "LIVE SYNCED", green: true }
+      ]
+    }
+  ];
+
+  // Hydrate dynamic config values
+  function bindConfig() {
+    document.querySelectorAll("[data-version]").forEach(el => { el.textContent = cfg.version || "v1.8.1"; });
+    document.querySelectorAll("[data-size]").forEach(el => { el.textContent = cfg.appSize || "1.1 MB"; });
+    document.querySelectorAll("[data-monthly-price]").forEach(el => { el.textContent = cfg.monthlyPrice || "$4.99"; });
+    document.querySelectorAll("[data-lifetime-price]").forEach(el => { el.textContent = cfg.lifetimePrice || "$29.99"; });
+    document.querySelectorAll("[data-lifetime-regular]").forEach(el => { el.textContent = cfg.lifetimeRegularPrice || "$39.99"; });
+
+    document.querySelectorAll("[data-download]").forEach(el => { el.href = cfg.downloadUrl || "#"; });
+    document.querySelectorAll("[data-github]").forEach(el => { el.href = cfg.githubRepoUrl || "#"; });
+    document.querySelectorAll("[data-discord]").forEach(el => { el.href = cfg.discordUrl || "#"; });
+    document.querySelectorAll("[data-vt]").forEach(el => { el.href = cfg.virusTotalUrl || "#"; });
+
+    bindCheckout("[data-buy-monthly]", cfg.lemonMonthlyUrl, "Monthly Pro (" + (cfg.monthlyPrice || "$4.99") + "/mo)");
+    bindCheckout("[data-buy-lifetime]", cfg.lemonLifetimeUrl, "Lifetime Pro (" + (cfg.lifetimePrice || "$29.99") + ")");
+  }
+
+  function bindCheckout(selector, url, label) {
+    document.querySelectorAll(selector).forEach(el => {
+      if (url && !url.startsWith("#pricing-setup")) {
+        el.href = url;
+        el.classList.add("lemonsqueezy-button");
+      } else {
+        el.href = "#pricing";
+        el.addEventListener("click", function (e) {
+          e.preventDefault();
+          showToast("Checkout link ready to connect: open docs/config.js and paste your Lemon Squeezy " + label + " URL.");
+        });
+      }
+    });
+  }
+
+  let toastTimer = null;
+  function showToast(msg) {
+    const t = document.getElementById("toast");
+    if (!t) return;
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => t.classList.remove("show"), 4500);
+  }
+
+  // Render interactive Pro Spotlight
+  function initSpotlight() {
+    const tabBar = document.getElementById("spot-tabs");
+    const body = document.getElementById("spot-body");
+    if (!tabBar || !body) return;
+
+    function render(idx) {
+      const s = SPOTLIGHTS[idx];
+      tabBar.querySelectorAll(".spot-tab").forEach((b, i) => b.classList.toggle("active", i === idx));
+      body.innerHTML = `
+        <div>
+          <span class="spot-badge">${s.badge}</span>
+          <h3 class="spot-title">${s.title}</h3>
+          <p class="spot-desc">${s.desc}</p>
+          <ul class="spot-list">
+            ${s.bullets.map(b => `<li><span class="check-ico">✓</span><span>${b}</span></li>`).join("")}
+          </ul>
+          <a class="btn btn-gold" href="#pricing">Unlock All Pro Tools →</a>
+        </div>
+        <div class="spot-mock">
+          <div class="mock-bar">
+            <div class="mock-dots"><i></i><i></i><i></i></div>
+            <span>${s.mockTitle}</span>
+          </div>
+          <div class="mock-content">
+            ${s.rows.map(r => `
+              <div class="mock-row">
+                <span>${r.left}</span>
+                <span class="mock-tag ${r.green ? "green" : ""}">${r.right}</span>
+              </div>
+            `).join("")}
+          </div>
+        </div>
+      `;
+    }
+
+    SPOTLIGHTS.forEach((s, i) => {
+      const btn = document.createElement("button");
+      btn.className = "spot-tab" + (i === 0 ? " active" : "");
+      btn.textContent = s.tab;
+      btn.addEventListener("click", () => render(i));
+      tabBar.appendChild(btn);
+    });
+    render(0);
+  }
+
+  // Render 8-game library with live filter & search
+  function initGames() {
+    const grid = document.getElementById("games-grid");
+    const search = document.getElementById("game-search");
+    const pills = document.querySelectorAll(".pill[data-genre]");
+    if (!grid) return;
+
+    let activeGenre = "All";
+
+    function render() {
+      const q = (search ? search.value : "").trim().toLowerCase();
+      const filtered = GAMES.filter(g => {
+        if (activeGenre !== "All" && g.genre !== activeGenre) return false;
+        if (!q) return true;
+        const hay = (g.title + " " + g.tagline + " " + g.desc + " " + g.chips.map(c => c.text).join(" ")).toLowerCase();
+        return hay.includes(q);
+      });
+
+      grid.innerHTML = filtered.map(g => `
+        <article class="game-card" style="--card-accent:${g.accent}">
+          <div class="game-banner">
+            <span class="genre-badge">${g.genre}</span>
+            <span class="live-badge">● Live Verified</span>
+            <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/${g.steamId}/header.jpg"
+                 alt="${g.title} cover art" loading="lazy" />
+          </div>
+          <div class="game-body">
+            <h3 class="game-title">${g.title}</h3>
+            <div class="game-sub">${g.tagline}</div>
+            <p class="game-desc">${g.desc}</p>
+            <div class="chips">
+              ${g.chips.map(c => `<span class="chip ${c.pro ? "pro" : ""}">${c.text}</span>`).join("")}
+            </div>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    pills.forEach(p => {
+      p.addEventListener("click", () => {
+        activeGenre = p.getAttribute("data-genre");
+        pills.forEach(x => x.classList.toggle("active", x === p));
+        render();
+      });
+    });
+    if (search) search.addEventListener("input", render);
+    render();
+  }
+
+  // FAQ accordion
+  function initFaq() {
+    document.querySelectorAll(".faq-q").forEach(btn => {
+      btn.addEventListener("click", () => {
+        btn.parentElement.classList.toggle("open");
+      });
+    });
+  }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    bindConfig();
+    initSpotlight();
+    initGames();
+    initFaq();
+  });
+})();

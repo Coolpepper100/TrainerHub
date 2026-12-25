@@ -1,0 +1,9 @@
+# Keep proprietary C# source, binaries, and release builds out of the public website repo
+src/
+releases/
+Blueprints/
+*.exe
+*.dll
+*.pdb
+*.ps1
+version.txt
