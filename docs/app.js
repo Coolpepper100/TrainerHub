@@ -231,20 +231,21 @@
     document.querySelectorAll("[data-discord]").forEach(el => { el.href = cfg.discordUrl || "#"; });
     document.querySelectorAll("[data-vt]").forEach(el => { el.href = cfg.virusTotalUrl || "#"; });
 
-    bindCheckout("[data-buy-monthly]", cfg.lemonMonthlyUrl, "Monthly Pro (" + (cfg.monthlyPrice || "$4.99") + "/mo)");
-    bindCheckout("[data-buy-lifetime]", cfg.lemonLifetimeUrl, "Lifetime Pro (" + (cfg.lifetimePrice || "$29.99") + ")");
+    bindCheckout("[data-buy-monthly]", cfg.stripeMonthlyUrl || cfg.lemonMonthlyUrl, "Monthly Pro (" + (cfg.monthlyPrice || "$4.99") + "/mo)");
+    bindCheckout("[data-buy-lifetime]", cfg.stripeLifetimeUrl || cfg.lemonLifetimeUrl, "Lifetime Pro (" + (cfg.lifetimePrice || "$29.99") + ")");
   }
 
   function bindCheckout(selector, url, label) {
     document.querySelectorAll(selector).forEach(el => {
       if (url && !url.startsWith("#pricing-setup")) {
         el.href = url;
-        el.classList.add("lemonsqueezy-button");
+        el.target = "_blank";
+        el.rel = "noopener";
       } else {
         el.href = "#pricing";
         el.addEventListener("click", function (e) {
           e.preventDefault();
-          showToast("Checkout link ready to connect: open docs/config.js and paste your Lemon Squeezy " + label + " URL.");
+          showToast("Checkout launching soon — Stripe Payment Links for " + label + " are being connected in docs/config.js.");
         });
       }
     });

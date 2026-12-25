@@ -1,5 +1,5 @@
 // TrainerHub Website Configuration
-// Update these URLs once your Lemon Squeezy store and Discord server are live.
+// Update these URLs once your Stripe Payment Links and Discord server are live.
 window.TRAINERHUB_CONFIG = {
   version: "v2.0.0",
   appSize: "1.2 MB",
@@ -7,12 +7,11 @@ window.TRAINERHUB_CONFIG = {
   downloadUrl: "https://github.com/Coolpepper100/TrainerHub/releases/latest",
   virusTotalUrl: "https://www.virustotal.com/",
   discordUrl: "https://discord.gg/your-invite-here",
-  supportEmail: "", // Optional: add your support email for Lemon Squeezy verification (e.g. "you@gmail.com")
+  supportEmail: "",
 
-  // Replace with your Lemon Squeezy checkout links once created:
-  // Tip: Enable "License Keys" on both products in Lemon Squeezy (e.g. 3 activations per key).
-  lemonMonthlyUrl: "#pricing-setup-monthly",
-  lemonLifetimeUrl: "#pricing-setup-lifetime",
+  // Replace with your Stripe Payment Links once created (https://buy.stripe.com/...):
+  stripeMonthlyUrl: "#pricing-setup-monthly",
+  stripeLifetimeUrl: "#pricing-setup-lifetime",
 
   // Displayed pricing
   monthlyPrice: "$4.99",

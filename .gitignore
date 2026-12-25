@@ -1,6 +1,7 @@
 # Keep proprietary C# source, binaries, and release builds out of the public website repo
 src/
 releases/
+license-worker/
 Blueprints/
 *.exe
 *.dll
