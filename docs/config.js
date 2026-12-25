@@ -1,8 +1,8 @@
 // TrainerHub Website Configuration
 // Update these URLs once your Lemon Squeezy store and Discord server are live.
 window.TRAINERHUB_CONFIG = {
-  version: "v1.8.1",
-  appSize: "1.1 MB",
+  version: "v2.0.0",
+  appSize: "1.2 MB",
   githubRepoUrl: "https://github.com/Coolpepper100/TrainerHub",
   downloadUrl: "https://github.com/Coolpepper100/TrainerHub/releases/latest",
   virusTotalUrl: "https://www.virustotal.com/",

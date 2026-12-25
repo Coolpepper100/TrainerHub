@@ -18,6 +18,21 @@
       ]
     },
     {
+      id: "eldenring",
+      title: "Elden Ring",
+      genre: "RPG",
+      steamId: "1245620",
+      accent: "#dab256",
+      tagline: "Offline & Seamless Co-op Save Editor • DLC Blessings • .sl2 ↔ .co2",
+      desc: "Zero anti-cheat tampering. Edit Runes, all 8 Stats, Scadutree & Spirit Ash Blessings with automatic backups and MD5 checksum signing — plus level-scaled Meta Build Presets, Slot Cloner & SteamID Transfer.",
+      chips: [
+        { text: "PRO: Build Presets", pro: true },
+        { text: "PRO: .sl2 ↔ .co2 & Clone", pro: true },
+        { text: "DLC Blessings", pro: false },
+        { text: "Auto-Backup + MD5", pro: false }
+      ]
+    },
+    {
       id: "bg3",
       title: "Baldur's Gate 3",
       genre: "RPG",

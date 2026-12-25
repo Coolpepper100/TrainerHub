@@ -7,9 +7,10 @@
 
 ---
 
-## Included Games (8 Live-Verified Companions)
+## Included Games (9 Live-Verified Companions)
 
 - **Monster Hunter Wilds** — Artian 5-Slot Reinforcement Roll Editor, live 775 Item & 737 Jewel Spawner, 1-click Meta Kits, God Mode / Infinite Stamina / Max Sharpness / Infinite Pouch Consumables / 100% Crit / Damage Mult, Live Monster HP & Overlay, and 1-click REFramework installer.
+- **Elden Ring** — Safe Offline & Seamless Co-op Save Editor (`.sl2` & `.co2`, zero EAC tampering) with automatic timestamped backups and full BND4 MD5 checksum signing. Edit Runes, all 8 Stats (auto-syncing Rune Level & exact Base HP/FP/Stamina), Shadow of the Erdtree Scadutree & Revered Spirit Ash Blessings, 6 level-scaled Meta Build Presets, Character Slot Cloner, 1-click `.sl2 ↔ .co2` converter, and SteamID64 transfer patcher.
 - **Baldur's Gate 3** — Save-persistent Custom Gear & Enchantment Forge, 6 Act-scaled Meta Build Kits, 1-click Camp Buffs, Bulk Inventory Cleaner, full Party/Stats/Spells/Feats/Approval editor, and 1-click Script Extender installer.
 - **Valheim** — Live 3D Holographic Blueprint Placer, Flatten Earth terrain tool, Path of Valheiman & Beyond suites, Boss & Trader map pins, No-Cost Build, Fly/God/Ghost, and 1-click BepInEx Bridge installer.
 - **Divinity: Original Sin 2 DE** — Custom Gear Forge (Armor, Shields & 2H weapons with Life Steal/Cleave/Rune slots), Realistic vs God-Roll full gear sets, level-scaled Build Skill Presets, Inventory Cleaner, and 1-click Script Extender setup.
