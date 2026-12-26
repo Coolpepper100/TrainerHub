@@ -23,11 +23,11 @@
       genre: "RPG",
       steamId: "1245620",
       accent: "#dab256",
-      tagline: "Offline & Seamless Co-op Save Editor • DLC Blessings • .sl2 ↔ .co2",
-      desc: "Zero anti-cheat tampering. Edit Runes, all 8 Stats, Scadutree & Spirit Ash Blessings with automatic backups and MD5 checksum signing — plus level-scaled Meta Build Presets, Slot Cloner & SteamID Transfer.",
+      tagline: "Save & Inventory Editor (.sl2 / .co2) • DLC Blessings • Seamless Co-op",
+      desc: "Zero anti-cheat tampering. Edit Runes, all 8 Stats, Inventory & 1-Click Stones/Glovewort/Runes/Talismans Kits, Scadutree Blessings, Meta Build Presets, Slot Cloner & SteamID Transfer — with automatic backups & MD5 signing.",
       chips: [
-        { text: "PRO: Build Presets", pro: true },
-        { text: "PRO: .sl2 ↔ .co2 & Clone", pro: true },
+        { text: "PRO: Inventory & Kits", pro: true },
+        { text: "PRO: Build Presets & .co2", pro: true },
         { text: "DLC Blessings", pro: false },
         { text: "Auto-Backup + MD5", pro: false }
       ]

@@ -1,7 +1,7 @@
 // TrainerHub Website Configuration
 window.TRAINERHUB_CONFIG = {
-  version: "v2.1.0",
-  appSize: "1.2 MB",
+  version: "v2.2.0",
+  appSize: "1.3 MB",
   githubRepoUrl: "https://github.com/Coolpepper100/TrainerHub",
   downloadUrl: "https://github.com/Coolpepper100/TrainerHub/releases/latest",
   virusTotalUrl: "https://www.virustotal.com/",
