@@ -52,7 +52,7 @@
       title: "Valheim",
       genre: "Survival",
       steamId: "892970",
-      accent: "#58b2e8",
+      accent: "#40c4be",
       tagline: "3D Hologram Blueprints • Flatten Earth • BepInEx Bridge",
       desc: "Preview and place entire fortresses with live 3D shift/rotate holograms, flatten mountain peaks in 1 click, reveal Boss/Trader map pins, plus Path of Valheiman & Beyond suites.",
       chips: [
