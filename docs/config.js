@@ -5,7 +5,7 @@ window.TRAINERHUB_CONFIG = {
   githubRepoUrl: "https://github.com/Coolpepper100/TrainerHub",
   downloadUrl: "https://github.com/Coolpepper100/TrainerHub/releases/latest",
   virusTotalUrl: "https://www.virustotal.com/",
-  discordUrl: "https://discord.gg/your-invite-here",
+  discordUrl: "",
   supportEmail: "",
 
   // Live Stripe Managed Payments Links
