@@ -38,12 +38,12 @@
       genre: "RPG",
       steamId: "1086940",
       accent: "#da6052",
-      tagline: "Persistent Gear Forge • Act-Scaled Builds • Camp Buffs",
-      desc: "Forge save-persistent custom weapons & armor, apply 6 Act-scaled meta Build Kits, cast full Camp Buffs in 1 click, bulk-clean bags safely, and edit stats, spells, feats & approval.",
+      tagline: "Persistent Gear Forge • Challenge Modes • Act-Scaled Builds",
+      desc: "Forge save-persistent custom weapons & armor, launch 6 Challenge Modes (Tactician+ 2x–5x Enemy HP, Lone Wolf Solo, 1-HP No-Hit, Glass Cannon & Cursed Artifacts), apply Act-scaled Build Kits, and cast 1-click Camp Buffs.",
       chips: [
+        { text: "PRO: Challenge Modes", pro: true },
         { text: "PRO: Custom Gear Forge", pro: true },
         { text: "PRO: 6 Meta Build Kits", pro: true },
-        { text: "1-Click Camp Buffs", pro: false },
         { text: "1-Click SE Installer", pro: false }
       ]
     },
