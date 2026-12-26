@@ -1,7 +1,6 @@
 // TrainerHub Website Configuration
-// Update these URLs once your Stripe Payment Links and Discord server are live.
 window.TRAINERHUB_CONFIG = {
-  version: "v2.0.0",
+  version: "v2.0.1",
   appSize: "1.2 MB",
   githubRepoUrl: "https://github.com/Coolpepper100/TrainerHub",
   downloadUrl: "https://github.com/Coolpepper100/TrainerHub/releases/latest",
@@ -9,12 +8,14 @@ window.TRAINERHUB_CONFIG = {
   discordUrl: "https://discord.gg/your-invite-here",
   supportEmail: "",
 
-  // Replace with your Stripe Payment Links once created (https://buy.stripe.com/...):
-  stripeMonthlyUrl: "#pricing-setup-monthly",
-  stripeLifetimeUrl: "#pricing-setup-lifetime",
+  // Live Stripe Managed Payments Links
+  stripeLifetimeUrl: "https://buy.stripe.com/5kQeVf657fK94Z47abaIM01",
+  stripeYearlyUrl:   "https://buy.stripe.com/6oU9AVgJLg0dajocuvaIM00",
+  stripeMonthlyUrl:  "https://buy.stripe.com/8x28wR1OR2Xn8bg1PRaIM02",
 
   // Displayed pricing
   monthlyPrice: "$4.99",
-  lifetimePrice: "$29.99",
-  lifetimeRegularPrice: "$39.99"
+  yearlyPrice: "$39.99",
+  lifetimePrice: "$39.99",
+  lifetimeRegularPrice: "$59.99"
 };

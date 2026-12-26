@@ -223,16 +223,18 @@
     document.querySelectorAll("[data-version]").forEach(el => { el.textContent = cfg.version || "v1.8.1"; });
     document.querySelectorAll("[data-size]").forEach(el => { el.textContent = cfg.appSize || "1.1 MB"; });
     document.querySelectorAll("[data-monthly-price]").forEach(el => { el.textContent = cfg.monthlyPrice || "$4.99"; });
-    document.querySelectorAll("[data-lifetime-price]").forEach(el => { el.textContent = cfg.lifetimePrice || "$29.99"; });
-    document.querySelectorAll("[data-lifetime-regular]").forEach(el => { el.textContent = cfg.lifetimeRegularPrice || "$39.99"; });
+    document.querySelectorAll("[data-yearly-price]").forEach(el => { el.textContent = cfg.yearlyPrice || "$39.99"; });
+    document.querySelectorAll("[data-lifetime-price]").forEach(el => { el.textContent = cfg.lifetimePrice || "$39.99"; });
+    document.querySelectorAll("[data-lifetime-regular]").forEach(el => { el.textContent = cfg.lifetimeRegularPrice || "$59.99"; });
 
     document.querySelectorAll("[data-download]").forEach(el => { el.href = cfg.downloadUrl || "#"; });
     document.querySelectorAll("[data-github]").forEach(el => { el.href = cfg.githubRepoUrl || "#"; });
     document.querySelectorAll("[data-discord]").forEach(el => { el.href = cfg.discordUrl || "#"; });
     document.querySelectorAll("[data-vt]").forEach(el => { el.href = cfg.virusTotalUrl || "#"; });
 
-    bindCheckout("[data-buy-monthly]", cfg.stripeMonthlyUrl || cfg.lemonMonthlyUrl, "Monthly Pro (" + (cfg.monthlyPrice || "$4.99") + "/mo)");
-    bindCheckout("[data-buy-lifetime]", cfg.stripeLifetimeUrl || cfg.lemonLifetimeUrl, "Lifetime Pro (" + (cfg.lifetimePrice || "$29.99") + ")");
+    bindCheckout("[data-buy-monthly]", cfg.stripeMonthlyUrl, "Monthly Pro (" + (cfg.monthlyPrice || "$4.99") + "/mo)");
+    bindCheckout("[data-buy-yearly]", cfg.stripeYearlyUrl, "Yearly Pro (" + (cfg.yearlyPrice || "$39.99") + "/yr)");
+    bindCheckout("[data-buy-lifetime]", cfg.stripeLifetimeUrl, "Founder's Lifetime Pro (" + (cfg.lifetimePrice || "$39.99") + ")");
   }
 
   function bindCheckout(selector, url, label) {
