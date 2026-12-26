@@ -212,6 +212,50 @@ h1 {
 }
 .check-ico { color: var(--green); font-weight: 700; }
 
+/* VirusTotal + SHA-256 verification strip */
+.verify-strip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: -8px auto 22px;
+}
+.verify-strip[hidden] { display: none; }
+.vt-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--green);
+  background: rgba(87, 207, 135, 0.10);
+  border: 1px solid rgba(87, 207, 135, 0.38);
+  transition: background 0.15s, border-color 0.15s;
+}
+.vt-badge:hover { background: rgba(87, 207, 135, 0.18); border-color: rgba(87, 207, 135, 0.7); }
+.vt-badge svg { width: 16px; height: 16px; fill: currentColor; }
+.sha-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  font: inherit;
+  font-size: 0.8rem;
+  color: var(--muted);
+  background: rgba(21, 27, 42, 0.72);
+  border: 1px solid var(--border);
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s;
+}
+.sha-chip:hover { border-color: var(--border-hi); color: var(--text); }
+.sha-chip code { font-family: ui-monospace, 'Cascadia Code', Consolas, monospace; color: var(--text); font-size: 0.78rem; }
+.sha-lbl { font-weight: 600; letter-spacing: 0.04em; font-size: 0.72rem; }
+.sha-copy { color: var(--gold); font-weight: 600; }
+
 /* Stats strip */
 .stats-strip {
   margin: 42px auto 0;

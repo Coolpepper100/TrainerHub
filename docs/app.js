@@ -236,12 +236,50 @@
         el.style.display = "none";
       }
     });
-    document.querySelectorAll("[data-vt]").forEach(el => { el.href = cfg.virusTotalUrl || "#"; });
+    applySha(cfg.sha256 || "");
+    loadLatestReleaseSha();
 
     bindCheckout("[data-buy-monthly]", cfg.stripeMonthlyUrl, "Monthly Pro (" + (cfg.monthlyPrice || "$4.99") + "/mo)");
     bindCheckout("[data-buy-yearly]", cfg.stripeYearlyUrl, "Yearly Pro (" + (cfg.yearlyPrice || "$39.99") + "/yr)");
     bindCheckout("[data-buy-lifetime]", cfg.stripeLifetimeUrl, "Founder's Lifetime Pro (" + (cfg.lifetimePrice || "$39.99") + ")");
   }
+
+  // VirusTotal + SHA-256 verification (auto-syncs with the latest GitHub release asset digest)
+  let currentSha = "";
+  function applySha(sha) {
+    sha = (sha || "").trim().toLowerCase().replace(/^sha256:/, "");
+    const valid = /^[0-9a-f]{64}$/.test(sha);
+    const vtUrl = valid ? "https://www.virustotal.com/gui/file/" + sha : (cfg.virusTotalUrl || "https://www.virustotal.com/");
+    document.querySelectorAll("[data-vt]").forEach(el => { el.href = vtUrl; el.target = "_blank"; el.rel = "noopener"; });
+    if (!valid) return;
+    currentSha = sha;
+    document.querySelectorAll("[data-sha-short]").forEach(el => { el.textContent = sha.slice(0, 10) + "\u2026" + sha.slice(-8); });
+    document.querySelectorAll("[data-verify]").forEach(el => { el.hidden = false; });
+  }
+
+  function loadLatestReleaseSha() {
+    const m = (cfg.githubRepoUrl || "").match(/github\.com\/([^\/]+\/[^\/#?]+)/i);
+    if (!m || !window.fetch) return;
+    fetch("https://api.github.com/repos/" + m[1] + "/releases/latest", { headers: { Accept: "application/vnd.github+json" } })
+      .then(r => r.ok ? r.json() : null)
+      .then(rel => {
+        if (!rel || !rel.assets) return;
+        const exe = rel.assets.find(a => /\.exe$/i.test(a.name));
+        if (exe && exe.digest) applySha(exe.digest);
+      })
+      .catch(() => {});
+  }
+
+  document.addEventListener("click", e => {
+    const btn = e.target.closest && e.target.closest("[data-sha-copy]");
+    if (!btn || !currentSha) return;
+    const done = () => showToast("SHA-256 copied \u2014 compare it with Get-FileHash or paste it into VirusTotal.");
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(currentSha).then(done, () => window.prompt("SHA-256", currentSha));
+    } else {
+      window.prompt("SHA-256", currentSha);
+    }
+  });
 
   function bindCheckout(selector, url, label) {
     document.querySelectorAll(selector).forEach(el => {
