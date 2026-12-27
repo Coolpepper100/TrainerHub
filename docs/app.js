@@ -232,6 +232,8 @@
     document.querySelectorAll("[data-discord]").forEach(el => {
       if (cfg.discordUrl && !cfg.discordUrl.includes("your-invite-here")) {
         el.href = cfg.discordUrl;
+        el.target = "_blank";
+        el.rel = "noopener";
       } else {
         el.style.display = "none";
       }

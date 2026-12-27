@@ -7,7 +7,7 @@ window.TRAINERHUB_CONFIG = {
   virusTotalUrl: "https://www.virustotal.com/",
   // SHA-256 of the latest TrainerHub.exe (fallback only; the site auto-reads the live GitHub release digest)
   sha256: "a1e92bbbe919e7aea472fdbcf11f91d5459869b978a3803fd9441a900a1cb09d",
-  discordUrl: "",
+  discordUrl: "https://discord.gg/jBKutW7bax",
   supportEmail: "",
 
   // Live Stripe Managed Payments Links

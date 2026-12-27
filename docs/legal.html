@@ -48,7 +48,8 @@
       <h2>Support &amp; Contact</h2>
       <p>Need help with a license key, game update, or refund request?</p>
       <ul>
-        <li><strong>Email:</strong> <span id="legal-email">support via GitHub Issues</span></li>
+        <li><strong>Discord Community &amp; Support:</strong> <a id="legal-discord" style="color:var(--gold)" href="https://discord.gg/jBKutW7bax" target="_blank" rel="noopener">discord.gg/jBKutW7bax</a></li>
+        <li><strong>Email:</strong> <span id="legal-email">support via Discord or GitHub Issues</span></li>
         <li><strong>GitHub Issues &amp; Releases:</strong> <a id="legal-gh" style="color:var(--gold)" href="https://github.com/Coolpepper100/TrainerHub/issues">github.com/Coolpepper100/TrainerHub/issues</a></li>
       </ul>
     </section>
@@ -60,6 +61,13 @@
       if (cfg.supportEmail) {
         var el = document.getElementById("legal-email");
         el.innerHTML = '<a style="color:var(--gold)" href="mailto:' + cfg.supportEmail + '">' + cfg.supportEmail + '</a>';
+      }
+      if (cfg.discordUrl) {
+        var ds = document.getElementById("legal-discord");
+        if (ds) {
+          ds.href = cfg.discordUrl;
+          ds.textContent = cfg.discordUrl.replace(/^https?:\/\//, "");
+        }
       }
       if (cfg.githubRepoUrl) {
         var gh = document.getElementById("legal-gh");
