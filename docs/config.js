@@ -8,6 +8,7 @@ window.TRAINERHUB_CONFIG = {
   // SHA-256 of the latest TrainerHub.exe (fallback only; the site auto-reads the live GitHub release digest)
   sha256: "a39aa3e5c0e25d12fbe18e3a5cc195e7b523fe30da34ba3c42391fee432b45e6",
   discordUrl: "https://discord.gg/jBKutW7bax",
+  youtubeUrl: "https://www.youtube.com/@TrainerHubPC",
   supportEmail: "",
   licenseStatsUrl: "https://trainerhub-licenses.mramberger99.workers.dev/stats",
 

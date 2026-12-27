@@ -238,6 +238,15 @@
         el.style.display = "none";
       }
     });
+    document.querySelectorAll("[data-youtube]").forEach(el => {
+      if (cfg.youtubeUrl) {
+        el.href = cfg.youtubeUrl;
+        el.target = "_blank";
+        el.rel = "noopener";
+      } else {
+        el.style.display = "none";
+      }
+    });
     applySha(cfg.sha256 || "");
     loadLatestReleaseSha();
     loadFounderStats();
