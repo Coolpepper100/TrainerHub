@@ -9,6 +9,7 @@ window.TRAINERHUB_CONFIG = {
   sha256: "a39aa3e5c0e25d12fbe18e3a5cc195e7b523fe30da34ba3c42391fee432b45e6",
   discordUrl: "https://discord.gg/jBKutW7bax",
   supportEmail: "",
+  licenseStatsUrl: "https://trainerhub-licenses.mramberger99.workers.dev/stats",
 
   // Live Stripe Managed Payments Links
   stripeLifetimeUrl: "https://buy.stripe.com/5kQeVf657fK94Z47abaIM01",

@@ -240,6 +240,7 @@
     });
     applySha(cfg.sha256 || "");
     loadLatestReleaseSha();
+    loadFounderStats();
 
     bindCheckout("[data-buy-monthly]", cfg.stripeMonthlyUrl, "Monthly Pro (" + (cfg.monthlyPrice || "$4.99") + "/mo)");
     bindCheckout("[data-buy-yearly]", cfg.stripeYearlyUrl, "Yearly Pro (" + (cfg.yearlyPrice || "$39.99") + "/yr)");
@@ -282,6 +283,41 @@
       window.prompt("SHA-256", currentSha);
     }
   });
+
+  // Live Founder's Batch seat counter (real paid Stripe keys only via Worker /stats)
+  function loadFounderStats() {
+    const url = cfg.licenseStatsUrl;
+    if (!url || !window.fetch) return;
+    const meter = document.querySelector("[data-seat-meter]");
+    if (!meter) return;
+
+    fetch(url)
+      .then(r => r.ok ? r.json() : null)
+      .then(d => {
+        if (!d || !d.ok || typeof d.batch_remaining !== "number") return;
+        const tag = document.querySelector("[data-batch-tag]");
+        const nextEl = document.querySelector("[data-batch-next]");
+        const textEl = document.querySelector("[data-seat-text]");
+        const fillEl = document.querySelector("[data-seat-fill]");
+
+        if (d.sold_out) {
+          if (tag) tag.textContent = "Founder's Retired (1,000 / 1,000 Sold)";
+          if (nextEl) nextEl.style.display = "none";
+          if (textEl) textEl.textContent = "0 left — Sold out";
+          if (fillEl) fillEl.style.width = "100%";
+        } else {
+          if (tag) tag.textContent = "Batch " + d.batch_number + " • " + d.batch_remaining + " of " + d.batch_cap + " Left";
+          if (nextEl && d.next_price) {
+            nextEl.textContent = d.next_price === "Retired" ? "Final batch" : ("Next batch: " + d.next_price);
+          }
+          if (textEl) textEl.textContent = d.batch_remaining + " / " + d.batch_cap + " left at " + d.batch_price;
+          const pct = Math.max(3, Math.min(100, Math.round((d.batch_sold / d.batch_cap) * 100)));
+          if (fillEl) fillEl.style.width = pct + "%";
+        }
+        meter.hidden = false;
+      })
+      .catch(() => {});
+  }
 
   function bindCheckout(selector, url, label) {
     document.querySelectorAll(selector).forEach(el => {

@@ -14,6 +14,7 @@
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://coolpepper100.github.io/TrainerHub/" />
   <meta name="twitter:title" content="TrainerHub — Way Beyond Basic Cheats" />
   <meta name="twitter:description" content="9 single-player &amp; private co-op PC game companions in one 1.3 MB native Windows app. Zero ads, zero 2-hour timers." />
   <meta name="twitter:image" content="https://coolpepper100.github.io/TrainerHub/og-preview.png" />
@@ -92,7 +93,34 @@
             <code data-sha-short>loading...</code>
             <span class="sha-copy">Copy</span>
           </button>
+          <a class="smartscreen-link" href="#first-launch">First launch prompt?</a>
         </div>
+        <details class="first-launch-box" id="first-launch">
+          <summary>First launch on Windows? Quick 10-second SmartScreen guide</summary>
+          <div class="fl-grid">
+            <div class="fl-step">
+              <div class="fl-num">1</div>
+              <div>
+                <strong>Verify before running</strong>
+                <p>Click <em>View VirusTotal Scan</em> above — every release matches its public SHA-256 hash.</p>
+              </div>
+            </div>
+            <div class="fl-step">
+              <div class="fl-num">2</div>
+              <div>
+                <strong>Click &ldquo;More info&rdquo;</strong>
+                <p>Because TrainerHub is a brand-new unsigned indie tool, Windows SmartScreen shows <em>&ldquo;Windows protected your PC.&rdquo;</em></p>
+              </div>
+            </div>
+            <div class="fl-step">
+              <div class="fl-num">3</div>
+              <div>
+                <strong>Click &ldquo;Run anyway&rdquo;</strong>
+                <p>No installer, no background service, no account needed for Free tier. Windows remembers your choice after first run.</p>
+              </div>
+            </div>
+          </div>
+        </details>
         <div class="hero-meta">
           <span><span class="check-ico">✓</span> Single-player &amp; private co-op only</span>
           <span><span class="check-ico">✓</span> No account needed for Free tier</span>
@@ -237,10 +265,17 @@
 
           <!-- Lifetime Pro (Featured) -->
           <div class="price-card featured">
-            <span class="popular-tag">Batch 1 • First 200 Founders</span>
+            <span class="popular-tag" data-batch-tag>Batch 1 • First 200 Founders</span>
             <h3 class="tier-name">Founder's Lifetime</h3>
             <p class="tier-sub">Strictly limited to 1,000 Founder keys ever (Batch 1: 200 at $39.99 → Batch 2: $59.99 → Batch 3: $79.99 → retired).</p>
-            <div class="price-val"><span data-lifetime-price>$39.99</span> <span class="price-unit">one-time</span><span class="price-next">Next batch: <span data-lifetime-regular>$59.99</span></span></div>
+            <div class="price-val"><span data-lifetime-price>$39.99</span> <span class="price-unit">one-time</span><span class="price-next" data-batch-next>Next batch: <span data-lifetime-regular>$59.99</span></span></div>
+            <div class="seat-meter" data-seat-meter hidden>
+              <div class="seat-row">
+                <span class="seat-live"><i class="dot-live"></i> Live inventory</span>
+                <strong data-seat-text>200 / 200 left</strong>
+              </div>
+              <div class="seat-track"><div class="seat-fill" data-seat-fill style="width: 2%"></div></div>
+            </div>
             <div class="price-note">Same price as 1 year • Instant Stripe key • Up to 3 PCs</div>
             <ul class="feat-list">
               <li><span class="check-ico">✓</span><span><strong>Everything in Free</strong>, plus every Pro Creative Tool:</span></li>
@@ -312,6 +347,43 @@
               Next on the roadmap: <strong>Stardew Valley</strong> (SMAPI Farm &amp; Perfection Companion), <strong>Don't Starve Together</strong> (Lua Co-op Companion), and <strong>Terraria</strong>. Suggest and vote on upcoming titles in our <a data-discord href="#" target="_blank" rel="noopener" style="color: var(--gold); text-decoration: underline;">Discord community</a> or via <a data-github href="#" target="_blank" rel="noopener" style="color: var(--gold); text-decoration: underline;">GitHub Issues</a>.
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dedicated Tool Guides (High-Intent SEO Links) -->
+    <section id="guides" class="guides-sec">
+      <div class="wrap">
+        <div class="sec-head" style="margin-bottom:28px;">
+          <div class="sec-kicker">Deep Dive Tool Guides</div>
+          <h2>Explore Flagship Engine Companions</h2>
+          <p>Jump straight into the tool you came for — every guide includes a Solo/Private safety checklist and instant SHA-256 verification.</p>
+        </div>
+        <div class="guides-grid">
+          <a class="guide-card" href="mh-wilds-artian-editor.html">
+            <span class="guide-kicker" style="color:#e07c48;">MONSTER HUNTER WILDS</span>
+            <h3>Artian Forge 5-Slot Roll Editor</h3>
+            <p>Edit Attack, Affinity, Element &amp; Sharpness EX reinforcement rolls, spawn 737 jewels &amp; track Live Monster HP.</p>
+            <span class="guide-cta">Read Guide →</span>
+          </a>
+          <a class="guide-card" href="elden-ring-save-editor.html">
+            <span class="guide-kicker" style="color:#dab256;">ELDEN RING + DLC</span>
+            <h3>Offline &amp; Seamless Co-op Save Editor</h3>
+            <p>Convert .sl2 ↔ .co2 in 1 click, edit stats, DLC blessings, inventory kits &amp; auto-resign all 12 MD5 checksums.</p>
+            <span class="guide-cta">Read Guide →</span>
+          </a>
+          <a class="guide-card" href="valheim-blueprint-tool.html">
+            <span class="guide-kicker" style="color:#40c4be;">VALHEIM</span>
+            <h3>3D Hologram Blueprints &amp; Flatten Earth</h3>
+            <p>Preview full fortresses in real time with shift/rotate holograms, flatten mountain summits &amp; reveal boss pins.</p>
+            <span class="guide-cta">Read Guide →</span>
+          </a>
+          <a class="guide-card" href="bg3-challenge-modes.html">
+            <span class="guide-kicker" style="color:#da6052;">BALDUR'S GATE 3</span>
+            <h3>Custom Gear Forge &amp; Challenge Modes</h3>
+            <p>6 save-persistent Challenge Modes (up to 5x Enemy HP, 1-HP No-Hit, Lone Wolf) plus Act-scaled Build Kits.</p>
+            <span class="guide-cta">Read Guide →</span>
+          </a>
         </div>
       </div>
     </section>
