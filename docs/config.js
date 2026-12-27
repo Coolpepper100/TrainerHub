@@ -12,7 +12,7 @@ window.TRAINERHUB_CONFIG = {
 
   // Live Stripe Managed Payments Links
   stripeLifetimeUrl: "https://buy.stripe.com/5kQeVf657fK94Z47abaIM01",
-  stripeYearlyUrl:   "https://buy.stripe.com/6oU9AVgJLg0dajocuvaIM00",
+  stripeYearlyUrl:   "https://buy.stripe.com/6oU9AVgJLgOdajocuvaIM00",
   stripeMonthlyUrl:  "https://buy.stripe.com/8x28wR1OR2Xn8bg1PRaIM02",
 
   // Displayed pricing

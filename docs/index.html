@@ -4,10 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>TrainerHub — Deep Creative Mod & Trainer Suite for PC Single-Player Games</title>
-  <meta name="description" content="Way beyond basic cheats. Custom Gear Forges, MH Wilds Artian Roll Editor, Valheim 3D Blueprints, Balatro Deck Forge, and Skyrim Live Mod Scanner — in one fast 1.1 MB app." />
+  <meta name="description" content="Way beyond basic cheats. Custom Gear Forges, MH Wilds Artian Forge, Elden Ring Save &amp; Inventory Editor, Valheim 3D Blueprints, Balatro Deck Forge, and Skyrim Live Mod Scanner — in one fast 1.3 MB app." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <meta property="og:title" content="TrainerHub — Way Beyond Basic Cheats" />
-  <meta property="og:description" content="9 live-verified PC game companions with Custom Gear Forges, Elden Ring Save Editor, 3D Blueprints, Artian Roll Editor & zero timers. Free core cheats + Pro creative tools." />
+  <meta property="og:description" content="9 live-verified PC game companions with Custom Gear Forges, Elden Ring Save &amp; Inventory Editor, 3D Blueprints, Artian Roll Editor &amp; zero timers. Free core cheats + Pro creative tools." />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://coolpepper100.github.io/TrainerHub/" />
+  <meta property="og:image" content="https://coolpepper100.github.io/TrainerHub/og-preview.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="TrainerHub — Way Beyond Basic Cheats" />
+  <meta name="twitter:description" content="9 single-player &amp; private co-op PC game companions in one 1.3 MB native Windows app. Zero ads, zero 2-hour timers." />
+  <meta name="twitter:image" content="https://coolpepper100.github.io/TrainerHub/og-preview.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
@@ -26,7 +35,7 @@
         <span>TRAINERHUB</span>
         <span class="ver-pill" data-version>v2.2.0</span>
       </a>
-      <nav class="nav-links">
+      <nav class="nav-links" aria-label="Primary">
         <a href="#spotlight">Pro Tools</a>
         <a href="#games">Supported Games</a>
         <a href="#compare">Why TrainerHub</a>
@@ -34,10 +43,21 @@
         <a href="#faq">FAQ</a>
       </nav>
       <div class="nav-actions">
-        <a class="btn" data-download href="#">Download Free</a>
-        <a class="btn btn-gold" href="#pricing">Get Pro</a>
+        <a class="btn nav-dl" data-download href="#">Download Free</a>
+        <a class="btn btn-gold nav-pro" href="#pricing">Get Pro</a>
+        <button class="nav-toggle" type="button" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
+        </button>
       </div>
     </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile" hidden>
+      <a href="#spotlight">Pro Tools</a>
+      <a href="#games">Supported Games</a>
+      <a href="#compare">Why TrainerHub</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn" data-download href="#">Download Free</a>
+    </nav>
   </header>
 
   <!-- Hero -->
@@ -86,7 +106,7 @@
             <div class="stat-lbl">Live-verified companions</div>
           </div>
           <div class="stat-box">
-            <div class="stat-num" data-size>1.1 MB</div>
+            <div class="stat-num" data-size>1.3 MB</div>
             <div class="stat-lbl">Native Win64, zero Electron bloat</div>
           </div>
           <div class="stat-box">
@@ -116,13 +136,13 @@
       </div>
     </section>
 
-    <!-- 8-Game Library -->
+    <!-- 9-Game Library -->
     <section id="games">
       <div class="wrap">
         <div class="sec-head">
           <div class="sec-kicker">Included In One App</div>
           <h2>9 Flagship Single-Player &amp; Co-op Companions</h2>
-          <p>Every game is tested live against real current Steam builds — with more titles (Stardew Valley, Don't Starve Together, Terraria) voted on by Pro members.</p>
+          <p>Every game is tested live against real current Steam builds — with more titles (Stardew Valley, Don't Starve Together, Terraria) on the roadmap based on community requests.</p>
         </div>
 
         <div class="filter-bar">
@@ -132,7 +152,8 @@
             <button class="pill" data-genre="Survival">Survival</button>
             <button class="pill" data-genre="Roguelike">Roguelike</button>
           </div>
-          <input type="search" id="game-search" class="search-input" placeholder="Search games or tools (e.g. Artian, Forge)…" />
+          <label class="sr-only" for="game-search">Search supported games or tools</label>
+          <input type="search" id="game-search" class="search-input" aria-label="Search supported games or tools" placeholder="Search games or tools (e.g. Artian, Forge)…" />
         </div>
 
         <div class="games-grid" id="games-grid"></div>
@@ -147,19 +168,20 @@
           <h2>TrainerHub vs. Generic Trainer Apps</h2>
         </div>
         <div class="compare-card">
+          <div class="compare-scroll">
           <table class="compare-table">
             <thead>
               <tr>
                 <th>Feature</th>
                 <th class="col-th">TrainerHub</th>
-                <th class="col-other">Generic Trainers (WeMod / Plitch)</th>
+                <th class="col-other">Wand &amp; Generic Trainer Apps</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <td>Daily playtime limits on Free tier</td>
                 <td class="col-th">None — unlimited forever</td>
-                <td class="col-other">2-hour daily caps &amp; upgrade nags</td>
+                <td class="col-other">Daily free-tier timers (e.g. 2-hour cap on Wand) &amp; upgrade nags</td>
               </tr>
               <tr>
                 <td>Deep engine tools (Artian Forge, 3D Blueprints, Gear Forges)</td>
@@ -178,11 +200,12 @@
               </tr>
               <tr>
                 <td>Works offline after activation</td>
-                <td class="col-th">Yes — cached offline license</td>
+                <td class="col-th">Yes — 14-day encrypted offline cache</td>
                 <td class="col-other">Often requires online login</td>
               </tr>
             </tbody>
           </table>
+          </div>
         </div>
       </div>
     </section>
@@ -204,7 +227,7 @@
             <div class="price-val">$0</div>
             <div class="price-note">No account required • Zero timers</div>
             <ul class="feat-list">
-              <li><span class="check-ico">✓</span><span>Core cheats for all 9 games (God Mode, Stamina, Gold/Zenny, Elden Ring Stats/Runes/DLC Blessings)</span></li>
+              <li><span class="check-ico">✓</span><span>Core cheats for all 9 games (God Mode, Stamina, Gold/Zenny, MH Wilds Live Monster HP, Elden Ring Stats/Runes/DLC Blessings)</span></li>
               <li><span class="check-ico">✓</span><span>Basic Item &amp; Spell Spawners</span></li>
               <li><span class="check-ico">✓</span><span>1-Click official loader installers (REFramework, SE, Lovely, BepInEx)</span></li>
               <li><span class="check-ico">✓</span><span>Automatic GitHub Release updates</span></li>
@@ -216,16 +239,16 @@
           <div class="price-card featured">
             <span class="popular-tag">Batch 1 • First 200 Founders</span>
             <h3 class="tier-name">Founder's Lifetime</h3>
-            <p class="tier-sub">Strictly limited to 1,000 Founder keys ever (Batch 1: 200 at $39.99 → $59.99 → $79.99 → retired).</p>
-            <div class="price-val"><span data-lifetime-price>$39.99</span><span class="price-strike" data-lifetime-regular>$59.99</span> <span class="price-unit">one-time</span></div>
+            <p class="tier-sub">Strictly limited to 1,000 Founder keys ever (Batch 1: 200 at $39.99 → Batch 2: $59.99 → Batch 3: $79.99 → retired).</p>
+            <div class="price-val"><span data-lifetime-price>$39.99</span> <span class="price-unit">one-time</span><span class="price-next">Next batch: <span data-lifetime-regular>$59.99</span></span></div>
             <div class="price-note">Same price as 1 year • Instant Stripe key • Up to 3 PCs</div>
             <ul class="feat-list">
               <li><span class="check-ico">✓</span><span><strong>Everything in Free</strong>, plus every Pro Creative Tool:</span></li>
-              <li><span class="check-ico">✓</span><span><strong>MH Wilds:</strong> Artian 5-Slot Roll Editor, Meta Jewel Kits &amp; Monster HP Overlay</span></li>
-              <li><span class="check-ico">✓</span><span><strong>BG3 &amp; DOS2:</strong> Custom Gear &amp; Enchantment Forges + Act-Scaled Build Kits</span></li>
+              <li><span class="check-ico">✓</span><span><strong>MH Wilds:</strong> Artian Forge 5-Slot Roll Editor &amp; 1-Click Meta Presets</span></li>
+              <li><span class="check-ico">✓</span><span><strong>BG3 &amp; DOS2:</strong> Custom Gear Forges, Challenge Modes &amp; Act-Scaled Build Kits</span></li>
               <li><span class="check-ico">✓</span><span><strong>Valheim:</strong> 3D Hologram Blueprint Placer, Flatten Earth &amp; PoV/Beyond</span></li>
               <li><span class="check-ico">✓</span><span><strong>Balatro &amp; Skyrim:</strong> Deck Forge, Viral Combos &amp; Dual-Enchant Forge</span></li>
-              <li><span class="check-ico">✓</span><span><strong>Elden Ring &amp; MHS2:</strong> Build Presets, .sl2 ↔ .co2 Converter, Slot Cloner, 3x3 Gene Grid &amp; All future games</span></li>
+              <li><span class="check-ico">✓</span><span><strong>Elden Ring &amp; MHS2:</strong> Inventory &amp; Kits, Build Presets, .sl2 ↔ .co2 Converter, Slot Cloner, 3x3 Gene Grid &amp; Custom Themes</span></li>
             </ul>
             <a class="btn btn-gold" data-buy-lifetime href="#">Claim Founder's Lifetime →</a>
           </div>
@@ -237,10 +260,10 @@
             <div class="price-val"><span data-monthly-price>$4.99</span> <span class="price-unit">/ month</span></div>
             <div class="price-note">Or <strong data-yearly-price>$39.99</strong>/year (Save 33%) • Cancel anytime</div>
             <ul class="feat-list">
-              <li><span class="check-ico">✓</span><span>Unlocks every Pro Forge, Build Kit &amp; 3D Blueprint tool across all 9 games</span></li>
-              <li><span class="check-ico">✓</span><span>Early access to upcoming games (Stardew Valley, Don't Starve Together, Terraria)</span></li>
-              <li><span class="check-ico">✓</span><span>Priority game requests &amp; Discord Supporter role</span></li>
-              <li><span class="check-ico">✓</span><span>Offline grace cache so you can play without internet</span></li>
+              <li><span class="check-ico">✓</span><span>Unlocks every Pro Forge, Challenge Mode, Build Kit &amp; 3D Blueprint tool across all 9 games</span></li>
+              <li><span class="check-ico">✓</span><span>Custom App Themes &amp; Per-Game Accent Color Overrides</span></li>
+              <li><span class="check-ico">✓</span><span>Early access to upcoming games (Stardew Valley, Don't Starve Together, Terraria) &amp; priority game requests</span></li>
+              <li><span class="check-ico">✓</span><span>14-day encrypted offline grace cache between license checks</span></li>
             </ul>
             <div style="display:flex;flex-direction:column;gap:8px;margin-top:auto">
               <a class="btn" data-buy-monthly href="#">Start Monthly Pro ($4.99/mo)</a>
@@ -260,33 +283,33 @@
         </div>
         <div class="faq-list">
           <div class="faq-item open">
-            <button class="faq-q"><span>Is TrainerHub safe? Does it ever bypass anti-cheat?</span><span class="faq-plus">+</span></button>
-            <div class="faq-a">
+            <button class="faq-q" type="button" aria-expanded="true" aria-controls="faq-a-1"><span>Is TrainerHub safe? Does it ever bypass anti-cheat?</span><span class="faq-plus" aria-hidden="true">+</span></button>
+            <div class="faq-a" id="faq-a-1">
               TrainerHub is strictly for <strong>single-player and private co-op games</strong>. It never targets competitive multiplayer games and never includes anti-cheat bypasses or disablers. Official community mod loaders (Norbyte's Script Extender, REFramework, Lovely, BepInEx) are downloaded straight from their original authors' official GitHub releases rather than bundled or modified.
             </div>
           </div>
           <div class="faq-item">
-            <button class="faq-q"><span>Why might Windows SmartScreen show a warning on download?</span><span class="faq-plus">+</span></button>
-            <div class="faq-a">
-              Brand-new indie Windows executables show a Windows SmartScreen prompt until they build download reputation or carry an EV/Trusted Signing certificate. Every TrainerHub release is built cleanly from source via GitHub Releases, and you can verify every binary hash on VirusTotal before running it. The SHA-256 shown under the Download button always matches the latest GitHub release, and the <a data-vt href="#" target="_blank" rel="noopener" style="color: var(--gold); text-decoration: underline;">VirusTotal scan</a> lets you check it yourself.
+            <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a-2"><span>Why might Windows SmartScreen or VirusTotal show a warning?</span><span class="faq-plus" aria-hidden="true">+</span></button>
+            <div class="faq-a" id="faq-a-2">
+              Brand-new unsigned indie Windows executables show a Windows SmartScreen prompt until they build download reputation or carry a paid code-signing certificate. On VirusTotal, all major security engines (Microsoft Defender, BitDefender, ESET, Malwarebytes, CrowdStrike, Google) report clean, though a lone generic heuristic scanner (such as SecureAge on unsigned executables) can occasionally show a <strong>1/54 false positive</strong>. Every TrainerHub release is published directly through official GitHub Releases with a public SHA-256 hash — check the exact binary anytime on the <a data-vt href="#" target="_blank" rel="noopener" style="color: var(--gold); text-decoration: underline;">live VirusTotal scan</a>.
             </div>
           </div>
           <div class="faq-item">
-            <button class="faq-q"><span>How does my Stripe Pro license key work?</span><span class="faq-plus">+</span></button>
-            <div class="faq-a">
-              Immediately after Stripe checkout, you are redirected straight to your personal <strong>TrainerHub Pro License Key</strong> page with a 1-click copy button. Paste your key into <strong>TrainerHub → Upgrade to Pro</strong> and all Pro tools unlock instantly on up to 3 Windows PCs (with 14-day offline caching).
+            <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a-3"><span>How does my Stripe Pro license key work?</span><span class="faq-plus" aria-hidden="true">+</span></button>
+            <div class="faq-a" id="faq-a-3">
+              Immediately after Stripe checkout, you are redirected straight to your personal <strong>TrainerHub Pro License Key</strong> page with a 1-click copy button. Paste your key into <strong>TrainerHub → Upgrade to Pro</strong> and all Pro tools unlock instantly on up to 3 Windows PCs (with 14-day encrypted offline caching).
             </div>
           </div>
           <div class="faq-item">
-            <button class="faq-q"><span>Will my friends need TrainerHub installed for private co-op?</span><span class="faq-plus">+</span></button>
-            <div class="faq-a">
+            <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a-4"><span>Will my friends need TrainerHub installed for private co-op?</span><span class="faq-plus" aria-hidden="true">+</span></button>
+            <div class="faq-a" id="faq-a-4">
               For host-side Script Extender companions like Baldur's Gate 3 and DOS2:DE, friends generally don't need the trainer installed to join your host session. For Monster Hunter Wilds, always keep combat cheats to Solo / Private lobbies out of respect for public SOS hunters.
             </div>
           </div>
           <div class="faq-item">
-            <button class="faq-q"><span>What games are coming next?</span><span class="faq-plus">+</span></button>
-            <div class="faq-a">
-              Next on the roadmap: <strong>Stardew Valley</strong> (SMAPI Farm &amp; Perfection Companion), <strong>Don't Starve Together</strong> (Lua Co-op Companion), and <strong>Terraria</strong>. Pro members vote directly on priority in Discord.
+            <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a-5"><span>What games are coming next?</span><span class="faq-plus" aria-hidden="true">+</span></button>
+            <div class="faq-a" id="faq-a-5">
+              Next on the roadmap: <strong>Stardew Valley</strong> (SMAPI Farm &amp; Perfection Companion), <strong>Don't Starve Together</strong> (Lua Co-op Companion), and <strong>Terraria</strong>. Suggest and vote on upcoming titles via <a data-github href="#" target="_blank" rel="noopener" style="color: var(--gold); text-decoration: underline;">GitHub Releases &amp; Issues</a>.
             </div>
           </div>
         </div>
@@ -296,7 +319,7 @@
 
   <footer>
     <div class="wrap foot-inner">
-      <div>© 2026 TrainerHub  •  Single-player &amp; private co-op companion suite. Not affiliated with Valve, Capcom, Larian, Bethesda, Iron Gate, or LocalThunk.</div>
+      <div>© 2026 TrainerHub  •  Single-player &amp; private co-op companion suite. Not affiliated with Valve, Capcom, FromSoftware, Bandai Namco, Larian, Bethesda, Iron Gate, LocalThunk, or Mega Crit.</div>
       <div class="foot-links">
         <a data-github href="#">GitHub Releases</a>
         <a data-vt href="#">VirusTotal</a>
@@ -308,7 +331,7 @@
     </div>
   </footer>
 
-  <div id="toast" class="toast"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
   <script src="config.js"></script>
   <script src="app.js"></script>
 </body>

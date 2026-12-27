@@ -8,11 +8,11 @@
       genre: "RPG",
       steamId: "2246340",
       accent: "#e07c48",
-      tagline: "Artian 5-Slot Roll Editor • 737 Jewels • REFramework Bridge",
-      desc: "Skip 200 hours of Artian savescumming. Edit all 5 reinforcement rolls, spawn 775 items & 737 decorations, toggle God Mode / Max Sharpness / 100% Crit, and track Live Monster HP.",
+      tagline: "Artian Forge 5-Slot Roll Editor • 737 Jewels • REFramework Bridge",
+      desc: "Skip 200 hours of Artian savescumming with Artian Forge. Edit all 5 reinforcement rolls, spawn 775 items & 737 decorations, toggle God Mode / Max Sharpness / 100% Crit, and track Live Monster HP.",
       chips: [
-        { text: "PRO: Artian Roll Editor", pro: true },
-        { text: "PRO: Meta Jewel Kits", pro: true },
+        { text: "PRO: Artian Forge", pro: true },
+        { text: "PRO: Artian Roll Presets", pro: true },
         { text: "Live Monster HP", pro: false },
         { text: "1-Click REFramework", pro: false }
       ]
@@ -83,12 +83,12 @@
       genre: "Roguelike",
       steamId: "2379780",
       accent: "#f05a65",
-      tagline: "239-Joker Forge • Viral Combos • Exact Deck Builder",
+      tagline: "239-Item Catalog • Viral Combos • Exact Deck Builder",
       desc: "Build dream naneinf runs in seconds. Spawn Polychrome Red-Seal Steel/Glass Kings, trigger 1-click viral Joker combos (Blueprint + Baron + Mime), edit money/ante, and unlock all stakes.",
       chips: [
         { text: "PRO: Deck & Card Forge", pro: true },
         { text: "PRO: Viral Combos", pro: true },
-        { text: "239-Joker Catalog", pro: false },
+        { text: "239-Item Catalog", pro: false },
         { text: "Zero Steamodded", pro: false }
       ]
     },
@@ -203,7 +203,7 @@
       title: "Craft Viral naneinf Decks in 2 Clicks.",
       desc: "Works on vanilla and modded Balatro with zero Steamodded dependency. Spawn exact Polychrome Red-Seal Steel Kings, duplicate Negative Blueprints, or fire 1-click viral combos.",
       bullets: [
-        "Live catalog of all 239 Jokers, Tarots, Planets, Spectrals & Vouchers",
+        "Live catalog of 239 items (150 Jokers plus Tarots, Planets, Spectrals & Vouchers)",
         "1-Click Viral Combos: Baron + Mime, Triboulet + Sock & Buskin, Perkeo Observatory",
         "Exact Card Forge: pick Rank, Suit, Enhancement, Edition & Seal — or upgrade whole deck",
         "1-Click Lovely Injector downloader & full Profile / Stake Unlocker"
@@ -371,6 +371,27 @@
         return hay.includes(q);
       });
 
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="games-empty" role="status" aria-live="polite">
+            <p>No supported games matched <strong></strong>.</p>
+            <button type="button" class="btn" id="reset-game-filters">Reset Filters</button>
+          </div>
+        `;
+        const strong = grid.querySelector("strong");
+        if (strong) strong.textContent = q ? ('"' + (search ? search.value.trim() : q) + '"') : activeGenre;
+        const resetBtn = document.getElementById("reset-game-filters");
+        if (resetBtn) {
+          resetBtn.addEventListener("click", () => {
+            activeGenre = "All";
+            if (search) search.value = "";
+            pills.forEach(x => x.classList.toggle("active", x.getAttribute("data-genre") === "All"));
+            render();
+          });
+        }
+        return;
+      }
+
       grid.innerHTML = filtered.map(g => `
         <article class="game-card" style="--card-accent:${g.accent}">
           <div class="game-banner">
@@ -406,9 +427,24 @@
   function initFaq() {
     document.querySelectorAll(".faq-q").forEach(btn => {
       btn.addEventListener("click", () => {
-        btn.parentElement.classList.toggle("open");
+        const isOpen = btn.parentElement.classList.toggle("open");
+        btn.setAttribute("aria-expanded", isOpen ? "true" : "false");
       });
     });
+  }
+
+  // Mobile navigation menu
+  function initMobileNav() {
+    const toggle = document.getElementById("nav-toggle");
+    const menu = document.getElementById("mobile-nav");
+    if (!toggle || !menu) return;
+    function setOpen(open) {
+      menu.hidden = !open;
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    }
+    toggle.addEventListener("click", () => setOpen(menu.hidden));
+    menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => setOpen(false)));
+    window.addEventListener("resize", () => { if (window.innerWidth > 920 && !menu.hidden) setOpen(false); });
   }
 
   document.addEventListener("DOMContentLoaded", () => {
@@ -416,5 +452,6 @@
     initSpotlight();
     initGames();
     initFaq();
+    initMobileNav();
   });
 })();
