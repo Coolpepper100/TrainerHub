@@ -1,12 +1,12 @@
 // TrainerHub Website Configuration
 window.TRAINERHUB_CONFIG = {
-  version: "v2.4.0",
+  version: "v2.4.1",
   appSize: "1.4 MB",
   githubRepoUrl: "https://github.com/Coolpepper100/TrainerHub",
   downloadUrl: "https://github.com/Coolpepper100/TrainerHub/releases/latest",
   virusTotalUrl: "https://www.virustotal.com/",
   // SHA-256 of the latest TrainerHub.exe (fallback only; the site auto-reads the live GitHub release digest)
-  sha256: "c59b3c0205e187c9467a7ca6ea8aa7775cbdadc3d14addb75af4acd52462d3cf",
+  sha256: "43dbeb8f0c45198d5e654de4109b802c2aa021ac21a2c7fe9e14147a72f059cb",
   discordUrl: "https://discord.gg/jBKutW7bax",
   youtubeUrl: "https://www.youtube.com/@TrainerHubPC",
   supportEmail: "",
