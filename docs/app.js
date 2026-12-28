@@ -151,13 +151,47 @@
         { text: "100% Capture & Hatch", pro: false },
         { text: "1-Click UE4SS", pro: false }
       ]
+    },
+    {
+      id: "stardew",
+      title: "Stardew Valley",
+      genre: "Survival",
+      steamId: "413150",
+      accent: "#7dd96b",
+      tagline: "Live SMAPI Companion • Perfection Suite • Quality Item Spawner",
+      desc: "1-click official Pathoschild/SMAPI installer + direct Launch SMAPI button. God Mode, Freeze Clock, Instant Catch, Super Magnet, One-Hit Monsters, Quality Item Spawner (Normal–Iridium), Instant Grow/Machines, Auto-Pet Animals, Endgame Gear, World Unlocks & Mine Floor Jumper.",
+      chips: [
+        { text: "PRO: Farm & Perfection", pro: true },
+        { text: "PRO: Warp & Mine Jumper", pro: true },
+        { text: "Quality Item Spawner", pro: false },
+        { text: "1-Click SMAPI + Launch", pro: false }
+      ]
     }
   ];
 
   const SPOTLIGHTS = [
     {
+      tab: "Stardew Valley — SMAPI Suite",
+      badge: "NEW IN v2.5.0 • PRO TOOL",
+      title: "1-Click SMAPI + Live Farm & Perfection Power Tools.",
+      desc: "Skip tedious installer prompts and two-menu launches. TrainerHub installs official Pathoschild/SMAPI cleanly, adds a direct Launch SMAPI button, and connects live to your solo or private co-op farm.",
+      bullets: [
+        "1-click official Pathoschild/SMAPI setup + direct Launch SMAPI button (zero extra menu hops)",
+        "Player & QoL: God Mode, Infinite Stamina/Water, Freeze Clock, Max Luck, Super Magnet, One-Hit Monsters & Instant Catch Fishing",
+        "1.6 Item Spawner with live catalog search & Quality picker (Normal / Silver / Gold / Iridium)",
+        "Pro Farm & Mines: Instant Grow/Machines, Auto-Pet + Fill Silos, 36-Slot Bag, Wallet/World Unlocks, Endgame Gear & Mines 120 / Skull 100 Jumper"
+      ],
+      mockTitle: "Stardew Bridge v2.0.0  •  SMAPI Connected",
+      rows: [
+        { left: "Goat Farm  •  Spring 1, Yr 1  •  Bag 36/36", right: "LIVE PERFECTION", green: false },
+        { left: "Item Spawner: Starfruit (x5)", right: "IRIDIUM (4★)", green: false },
+        { left: "Gear: Infinity Blade • Return Scepter • Adv. Rod", right: "ADDED", green: false },
+        { left: "Mine Jumper: UndergroundMine220 (Skull 100)", right: "LIVE VERIFIED", green: true }
+      ]
+    },
+    {
       tab: "Palworld — Live Pal Editor",
-      badge: "NEW IN v2.4.0 • PRO TOOL",
+      badge: "PRO CREATIVE TOOL",
       title: "1-Click UE4SS + Live Pal IV & Passive Editor.",
       desc: "No manual DLL juggling or save corruption. One click installs official Okaetsu/RE-UE4SS (palworld-4.0.0), connects live to your solo or private co-op world, and edits your party Pals on the fly.",
       bullets: [
@@ -254,8 +288,8 @@
 
   // Hydrate dynamic config values
   function bindConfig() {
-    document.querySelectorAll("[data-version]").forEach(el => { el.textContent = cfg.version || "v2.4.1"; });
-    document.querySelectorAll("[data-size]").forEach(el => { el.textContent = cfg.appSize || "1.4 MB"; });
+    document.querySelectorAll("[data-version]").forEach(el => { el.textContent = cfg.version || "v2.5.0"; });
+    document.querySelectorAll("[data-size]").forEach(el => { el.textContent = cfg.appSize || "1.5 MB"; });
     document.querySelectorAll("[data-monthly-price]").forEach(el => { el.textContent = cfg.monthlyPrice || "$4.99"; });
     document.querySelectorAll("[data-yearly-price]").forEach(el => { el.textContent = cfg.yearlyPrice || "$39.99"; });
     document.querySelectorAll("[data-lifetime-price]").forEach(el => { el.textContent = cfg.lifetimePrice || "$39.99"; });
