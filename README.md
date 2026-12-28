@@ -1,13 +1,15 @@
 # TrainerHub
 
-**Way beyond basic cheats.** A fast, standalone **1.2 MB** Windows companion suite for single-player & private co-op PC games — with built-in **GitHub Releases auto-updating** and 1-click official mod loader installers.
+**Way beyond basic cheats.** A fast, standalone **1.4 MB** Windows companion suite for single-player & private co-op PC games — with built-in **GitHub Releases auto-updating** and 1-click official mod loader installers.
 
 - **Website & Pricing:** https://coolpepper100.github.io/TrainerHub/
 - **Download Latest Release:** https://github.com/Coolpepper100/TrainerHub/releases/latest
 
 ---
 
-## Included Games (9 Live-Verified Companions)
+## Included Games (10 Live-Verified Companions)
+
+- **Palworld (NEW in v2.4.0)** — 1-click official **Okaetsu/RE-UE4SS (`palworld-4.0.0`)** installer + live in-world bridge (Bridge v3): God Mode, Infinite Stamina, Never Hungry, Zero Carry Weight, Infinite Ammo, Free Fly, Walk Speed (1x–3x), 100% Capture Rate, Instant Egg Hatching, World Time & Live Rate Multipliers (`ExpRate`, drops, damage), curated Item Spawner (`AddItem_ServerInternal`), 1-click Kits, Coordinate Teleport, and Live Party Pal Editor (Level 1–60, 100/100/100 IVs & 4-slot Passive Skills + Meta Presets).
 
 - **Monster Hunter Wilds** — Artian 5-Slot Reinforcement Roll Editor, live 775 Item & 737 Jewel Spawner, 1-click Meta Kits, God Mode / Infinite Stamina / Max Sharpness / Infinite Pouch Consumables / 100% Crit / Damage Mult, Live Monster HP & Overlay, and 1-click REFramework installer.
 - **Elden Ring** — Safe Offline & Seamless Co-op Save & Inventory Editor (`.sl2` & `.co2`, zero EAC tampering) with automatic timestamped backups and full BND4 MD5 checksum signing. Edit Runes, all 8 Stats, **Live Inventory & 1-Click Smithing/Somber Stones, Gloveworts, Lord/Marika Runes, Larval Tears & Meta Talisman Kits**, Shadow of the Erdtree Scadutree & Spirit Ash Blessings, 6 level-scaled Meta Build Presets, Slot Cloner, 1-click `.sl2 ↔ .co2` converter, and SteamID64 transfer patcher.
@@ -22,4 +24,4 @@
 ---
 
 ## Single-Player & Private Co-op Only
-TrainerHub is strictly built for single-player and private co-op play. It never targets competitive multiplayer titles and never bypasses anti-cheat systems. Official community mod loaders (REFramework, Norbyte's Script Extender, Lovely, BepInEx) are downloaded straight from their original authors' official GitHub releases.
+TrainerHub is strictly built for single-player and private co-op play. It never targets competitive multiplayer titles and never bypasses anti-cheat systems. Official community mod loaders (Okaetsu/RE-UE4SS, REFramework, Norbyte's Script Extender, Lovely, BepInEx) are downloaded straight from their original authors' official GitHub releases.

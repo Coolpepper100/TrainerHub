@@ -136,10 +136,44 @@
         { text: "Unlock All", pro: false },
         { text: "1-Click Toggle", pro: false }
       ]
+    },
+    {
+      id: "palworld",
+      title: "Palworld",
+      genre: "Survival",
+      steamId: "1623730",
+      accent: "#4cc8ff",
+      tagline: "Live UE4SS Companion • Pal IV/Passive Editor • 100% Capture",
+      desc: "1-click Okaetsu UE4SS (palworld-4.0.0) installer + live in-world controls: God Mode, Infinite Stamina, No Hunger/Weight, Free Fly, 100% Capture, Instant Hatch, Item Spawner, World Rates, and Party Pal IV/Passive Editor.",
+      chips: [
+        { text: "PRO: Pal Editor", pro: true },
+        { text: "PRO: Kits & Teleport", pro: true },
+        { text: "100% Capture & Hatch", pro: false },
+        { text: "1-Click UE4SS", pro: false }
+      ]
     }
   ];
 
   const SPOTLIGHTS = [
+    {
+      tab: "Palworld — Live Pal Editor",
+      badge: "NEW IN v2.4.0 • PRO TOOL",
+      title: "1-Click UE4SS + Live Pal IV & Passive Editor.",
+      desc: "No manual DLL juggling or save corruption. One click installs official Okaetsu/RE-UE4SS (palworld-4.0.0), connects live to your solo or private co-op world, and edits your party Pals on the fly.",
+      bullets: [
+        "1-click official Okaetsu UE4SS installer (auto-cleans legacy xinput1_3.dll)",
+        "Live World QoL: 100% Capture Rate, Instant Egg Hatch, Time & ExpRate/Drop multipliers",
+        "Survival & Combat: God Mode, Infinite Stamina, Zero Weight, Free Fly, Walk Speed & Item Spawner",
+        "Pro Pal Editor: Max 100/100/100 IVs, set Level (1–60) & swap 4 passives with 1-click meta presets"
+      ],
+      mockTitle: "Palworld Bridge v3  •  UE4SS Connected",
+      rows: [
+        { left: "Party Pal #2  |  BOSS_WizardOwl (Lv 13)", right: "100 / 100 / 100 IV", green: false },
+        { left: "Passives: Legend • Demon God • Serenity", right: "META PRESET", green: false },
+        { left: "World: PalCaptureRate 100 • Hatch 0h", right: "LIVE MEMORY", green: false },
+        { left: "Status: AddItem_ServerInternal", right: "LIVE VERIFIED", green: true }
+      ]
+    },
     {
       tab: "MH Wilds — Artian Forge",
       badge: "PRO CREATIVE TOOL",
@@ -220,8 +254,8 @@
 
   // Hydrate dynamic config values
   function bindConfig() {
-    document.querySelectorAll("[data-version]").forEach(el => { el.textContent = cfg.version || "v2.3.0"; });
-    document.querySelectorAll("[data-size]").forEach(el => { el.textContent = cfg.appSize || "1.3 MB"; });
+    document.querySelectorAll("[data-version]").forEach(el => { el.textContent = cfg.version || "v2.4.0"; });
+    document.querySelectorAll("[data-size]").forEach(el => { el.textContent = cfg.appSize || "1.4 MB"; });
     document.querySelectorAll("[data-monthly-price]").forEach(el => { el.textContent = cfg.monthlyPrice || "$4.99"; });
     document.querySelectorAll("[data-yearly-price]").forEach(el => { el.textContent = cfg.yearlyPrice || "$39.99"; });
     document.querySelectorAll("[data-lifetime-price]").forEach(el => { el.textContent = cfg.lifetimePrice || "$39.99"; });
