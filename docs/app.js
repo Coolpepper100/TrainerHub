@@ -288,7 +288,7 @@
 
   // Hydrate dynamic config values
   function bindConfig() {
-    document.querySelectorAll("[data-version]").forEach(el => { el.textContent = cfg.version || "v2.5.0"; });
+    document.querySelectorAll("[data-version]").forEach(el => { el.textContent = cfg.version || "v2.5.1"; });
     document.querySelectorAll("[data-size]").forEach(el => { el.textContent = cfg.appSize || "1.5 MB"; });
     document.querySelectorAll("[data-monthly-price]").forEach(el => { el.textContent = cfg.monthlyPrice || "$4.99"; });
     document.querySelectorAll("[data-yearly-price]").forEach(el => { el.textContent = cfg.yearlyPrice || "$39.99"; });
