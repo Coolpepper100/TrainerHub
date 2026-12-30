@@ -4,7 +4,7 @@ window.TRAINERHUB_CONFIG = {
   appSize: "1.5 MB",
   githubRepoUrl: "https://github.com/Coolpepper100/TrainerHub",
   downloadUrl: "https://github.com/Coolpepper100/TrainerHub/releases/latest",
-  virusTotalUrl: "https://www.virustotal.com/",
+  virusTotalUrl: "https://www.virustotal.com/gui/file/8e26c583f63488a5394a2f0cde9bdeb44fca4e4f8cc9ecc196cd7884a13e7644",
   // SHA-256 of the latest TrainerHub.exe (fallback only; the site auto-reads the live GitHub release digest)
   sha256: "8e26c583f63488a5394a2f0cde9bdeb44fca4e4f8cc9ecc196cd7884a13e7644",
   discordUrl: "https://discord.gg/jBKutW7bax",
