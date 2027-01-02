@@ -382,7 +382,8 @@
           if (nextEl) nextEl.style.display = "none";
           if (textEl) textEl.textContent = "0 left — Sold out";
           if (fillEl) fillEl.style.width = "100%";
-        } else {
+          meter.hidden = false;
+        } else if (typeof d.batch_sold === "number" && d.batch_sold >= 5) {
           if (tag) tag.textContent = "Batch " + d.batch_number + " • " + d.batch_remaining + " of " + d.batch_cap + " Left";
           if (nextEl && d.next_price) {
             nextEl.textContent = d.next_price === "Retired" ? "Final batch" : ("Next batch: " + d.next_price);
@@ -390,8 +391,11 @@
           if (textEl) textEl.textContent = d.batch_remaining + " / " + d.batch_cap + " left at " + d.batch_price;
           const pct = Math.max(3, Math.min(100, Math.round((d.batch_sold / d.batch_cap) * 100)));
           if (fillEl) fillEl.style.width = pct + "%";
+          meter.hidden = false;
+        } else {
+          // Stay cleanly hidden until real momentum begins (avoids showing an empty 200/200 bar)
+          meter.hidden = true;
         }
-        meter.hidden = false;
       })
       .catch(() => {});
   }
