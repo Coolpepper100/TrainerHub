@@ -40,7 +40,7 @@ A lightweight, portable **1.5 MB** Windows companion suite for **11 single-playe
 | **Divinity: Original Sin 2 DE** | Auto Script Extender setup, Party Stats/Gold/Source, Skill Unlocker & Inventory Cleaner | Custom Gear Forge (Life Steal, Cleave, Rune Slots) & Realistic vs God-Roll Build Sets | [DOS2 Guide](https://coolpepper100.github.io/TrainerHub/dos2-gear-forge.html) |
 | **Balatro** | Auto Lovely setup (zero Steamodded required), 239-Item Catalog, Money/Hands/Ante/Speed Controls | Deck & Card Forge (Rank/Suit/Enhancement/Edition/Seal) & Viral Joker Combos | [Balatro Guide](https://coolpepper100.github.io/TrainerHub/balatro-deck-forge.html) |
 | **Skyrim (LE / SE / AE)** | Live `.esm`/`.esp` Mod Scanner, Skills/Stats/Gold, Shout Unlocker & Console Bridge | Dual-Enchantment Gear Forge & 6 Tiered Build Kits | [Skyrim Guide](https://coolpepper100.github.io/TrainerHub/skyrim-mod-scanner.html) |
-| **Monster Hunter Stories 2** | Auto-Find Scanner, Zenny/EXP Multipliers & Combat Value Locks | Visual `3x3` Monstie Gene Grid Editor & Encrypted Save Editor with Backups | [Website](https://coolpepper100.github.io/TrainerHub/#games) |
+| **Monster Hunter Stories 2** | Auto-Find Scanner, Zenny/EXP Multipliers & Combat Value Locks | Visual `3x3` Monstie Gene Grid Editor & Encrypted Save Editor with Backups | [MHS2 Guide](https://coolpepper100.github.io/TrainerHub/mhs2-gene-editor.html) |
 | **Slay the Spire 2** | `F8` In-Game Overlay, God Mode, One-Hit Kill, Infinite Energy/Stars, Free Shop, Card/Relic/Potion Spawner, Unlock All | Included in Free tier | [STS2 Guide](https://coolpepper100.github.io/TrainerHub/slay-the-spire-2-trainer.html) |
 
 ---

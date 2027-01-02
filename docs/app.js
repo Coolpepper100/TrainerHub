@@ -4,6 +4,7 @@
   const GAMES = [
     {
       id: "mhwilds",
+      guideUrl: "mh-wilds-artian-editor.html",
       title: "Monster Hunter Wilds",
       genre: "RPG",
       steamId: "2246340",
@@ -19,6 +20,7 @@
     },
     {
       id: "eldenring",
+      guideUrl: "elden-ring-save-editor.html",
       title: "Elden Ring",
       genre: "RPG",
       steamId: "1245620",
@@ -34,6 +36,7 @@
     },
     {
       id: "bg3",
+      guideUrl: "bg3-challenge-modes.html",
       title: "Baldur's Gate 3",
       genre: "RPG",
       steamId: "1086940",
@@ -49,6 +52,7 @@
     },
     {
       id: "valheim",
+      guideUrl: "valheim-blueprint-tool.html",
       title: "Valheim",
       genre: "Survival",
       steamId: "892970",
@@ -64,6 +68,7 @@
     },
     {
       id: "dos2",
+      guideUrl: "dos2-gear-forge.html",
       title: "Divinity: Original Sin 2 DE",
       genre: "RPG",
       steamId: "435150",
@@ -79,6 +84,7 @@
     },
     {
       id: "balatro",
+      guideUrl: "balatro-deck-forge.html",
       title: "Balatro",
       genre: "Roguelike",
       steamId: "2379780",
@@ -94,6 +100,7 @@
     },
     {
       id: "skyrim",
+      guideUrl: "skyrim-mod-scanner.html",
       title: "The Elder Scrolls V: Skyrim",
       genre: "RPG",
       steamId: "489830",
@@ -109,6 +116,7 @@
     },
     {
       id: "mhs2",
+      guideUrl: "mhs2-gene-editor.html",
       title: "Monster Hunter Stories 2",
       genre: "RPG",
       steamId: "1277400",
@@ -124,6 +132,7 @@
     },
     {
       id: "sts2",
+      guideUrl: "slay-the-spire-2-trainer.html",
       title: "Slay the Spire 2",
       genre: "Roguelike",
       steamId: "2868840",
@@ -139,6 +148,7 @@
     },
     {
       id: "palworld",
+      guideUrl: "palworld-companion.html",
       title: "Palworld",
       genre: "Survival",
       steamId: "1623730",
@@ -154,6 +164,7 @@
     },
     {
       id: "stardew",
+      guideUrl: "stardew-valley-companion.html",
       title: "Stardew Valley",
       genre: "Survival",
       steamId: "413150",
@@ -526,6 +537,7 @@
             <div class="chips">
               ${g.chips.map(c => `<span class="chip ${c.pro ? "pro" : ""}">${c.text}</span>`).join("")}
             </div>
+            ${g.guideUrl ? `<a class="game-card-cta" href="${g.guideUrl}">View ${g.title} Guide →</a>` : ""}
           </div>
         </article>
       `).join("");
