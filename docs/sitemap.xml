@@ -2,42 +2,62 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://coolpepper100.github.io/TrainerHub/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://coolpepper100.github.io/TrainerHub/mh-wilds-artian-editor.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://coolpepper100.github.io/TrainerHub/elden-ring-save-editor.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://coolpepper100.github.io/TrainerHub/valheim-blueprint-tool.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://coolpepper100.github.io/TrainerHub/bg3-challenge-modes.html</loc>
-    <lastmod>2026-12-27</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://coolpepper100.github.io/TrainerHub/palworld-companion.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://coolpepper100.github.io/TrainerHub/stardew-valley-companion.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://coolpepper100.github.io/TrainerHub/mh-wilds-artian-editor.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://coolpepper100.github.io/TrainerHub/elden-ring-save-editor.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://coolpepper100.github.io/TrainerHub/valheim-blueprint-tool.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://coolpepper100.github.io/TrainerHub/bg3-challenge-modes.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://coolpepper100.github.io/TrainerHub/balatro-deck-forge.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://coolpepper100.github.io/TrainerHub/dos2-gear-forge.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://coolpepper100.github.io/TrainerHub/skyrim-mod-scanner.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://coolpepper100.github.io/TrainerHub/slay-the-spire-2-trainer.html</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://coolpepper100.github.io/TrainerHub/legal.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.3</priority>
   </url>
 </urlset>

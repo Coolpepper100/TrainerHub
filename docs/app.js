@@ -14,7 +14,7 @@
         { text: "PRO: Artian Forge", pro: true },
         { text: "PRO: Artian Roll Presets", pro: true },
         { text: "Live Monster HP", pro: false },
-        { text: "1-Click REFramework", pro: false }
+        { text: "Auto REFramework Setup", pro: false }
       ]
     },
     {
@@ -24,7 +24,7 @@
       steamId: "1245620",
       accent: "#dab256",
       tagline: "Save & Inventory Editor (.sl2 / .co2) • DLC Blessings • Seamless Co-op",
-      desc: "Zero anti-cheat tampering. Edit Runes, all 8 Stats, Inventory & 1-Click Stones/Glovewort/Runes/Talismans Kits, Scadutree Blessings, Meta Build Presets, Slot Cloner & SteamID Transfer — with automatic backups & MD5 signing.",
+      desc: "Zero anti-cheat tampering. Edit Runes, all 8 Stats, Inventory & Stones/Glovewort/Runes/Talismans Kits, Scadutree Blessings, Meta Build Presets, Slot Cloner & SteamID Transfer — with automatic backups & MD5 signing.",
       chips: [
         { text: "PRO: Inventory & Kits", pro: true },
         { text: "PRO: Build Presets & .co2", pro: true },
@@ -39,12 +39,12 @@
       steamId: "1086940",
       accent: "#da6052",
       tagline: "Persistent Gear Forge • Challenge Modes • Act-Scaled Builds",
-      desc: "Forge save-persistent custom weapons & armor, launch 6 Challenge Modes (Tactician+ 2x–5x Enemy HP, Lone Wolf Solo, 1-HP No-Hit, Glass Cannon & Cursed Artifacts), apply Act-scaled Build Kits, and cast 1-click Camp Buffs.",
+      desc: "Forge save-persistent custom weapons & armor, launch 6 Challenge Modes (Tactician+ 2x–5x Enemy HP, Lone Wolf Solo, 1-HP No-Hit, Glass Cannon & Cursed Artifacts), apply Act-scaled Build Kits, and cast instant Camp Buffs.",
       chips: [
         { text: "PRO: Challenge Modes", pro: true },
         { text: "PRO: Custom Gear Forge", pro: true },
         { text: "PRO: 6 Meta Build Kits", pro: true },
-        { text: "1-Click SE Installer", pro: false }
+        { text: "Auto SE Installer", pro: false }
       ]
     },
     {
@@ -54,7 +54,7 @@
       steamId: "892970",
       accent: "#40c4be",
       tagline: "3D Hologram Blueprints • Flatten Earth • BepInEx Bridge",
-      desc: "Preview and place entire fortresses with live 3D shift/rotate holograms, flatten mountain peaks in 1 click, reveal Boss/Trader map pins, plus Path of Valheiman & Beyond suites.",
+      desc: "Preview and place entire fortresses with live 3D shift/rotate holograms, flatten mountain peaks cleanly, reveal Boss/Trader map pins, plus Path of Valheiman & Beyond suites.",
       chips: [
         { text: "PRO: 3D Blueprints", pro: true },
         { text: "PRO: Flatten Earth", pro: true },
@@ -84,7 +84,7 @@
       steamId: "2379780",
       accent: "#f05a65",
       tagline: "239-Item Catalog • Viral Combos • Exact Deck Builder",
-      desc: "Build dream naneinf runs in seconds. Spawn Polychrome Red-Seal Steel/Glass Kings, trigger 1-click viral Joker combos (Blueprint + Baron + Mime), edit money/ante, and unlock all stakes.",
+      desc: "Build dream naneinf runs in seconds. Spawn Polychrome Red-Seal Steel/Glass Kings, trigger viral Joker combos (Blueprint + Baron + Mime), edit money/ante, and unlock all stakes.",
       chips: [
         { text: "PRO: Deck & Card Forge", pro: true },
         { text: "PRO: Viral Combos", pro: true },
@@ -129,12 +129,12 @@
       steamId: "2868840",
       accent: "#e8b248",
       tagline: "F8 In-Game Overlay • Card & Relic Spawner • Unlock All",
-      desc: "God Mode, One-Hit Kill, Infinite Energy & Stars, Free Shop, instant Card/Relic/Potion Spawner, and 1-click Unlock All Characters & Ascensions inside a clean F8 overlay.",
+      desc: "God Mode, One-Hit Kill, Infinite Energy & Stars, Free Shop, instant Card/Relic/Potion Spawner, and Unlock All Characters & Ascensions inside a clean F8 overlay.",
       chips: [
         { text: "F8 Overlay", pro: false },
         { text: "Card & Relic Spawner", pro: false },
         { text: "Unlock All", pro: false },
-        { text: "1-Click Toggle", pro: false }
+        { text: "Free Forever", pro: false }
       ]
     },
     {
@@ -144,12 +144,12 @@
       steamId: "1623730",
       accent: "#4cc8ff",
       tagline: "Live UE4SS Companion • Pal IV/Passive Editor • 100% Capture",
-      desc: "1-click Okaetsu UE4SS (palworld-4.0.0) installer + live in-world controls: God Mode, Infinite Stamina, No Hunger/Weight, Free Fly, 100% Capture, Instant Hatch, Item Spawner, World Rates, and Party Pal IV/Passive Editor.",
+      desc: "Automatic Okaetsu UE4SS (palworld-4.0.0) installer + live in-world controls: God Mode, Infinite Stamina, No Hunger/Weight, Free Fly, 100% Capture, Instant Hatch, Item Spawner, World Rates, and Party Pal IV/Passive Editor.",
       chips: [
         { text: "PRO: Pal Editor", pro: true },
         { text: "PRO: Kits & Teleport", pro: true },
         { text: "100% Capture & Hatch", pro: false },
-        { text: "1-Click UE4SS", pro: false }
+        { text: "Auto UE4SS Setup", pro: false }
       ]
     },
     {
@@ -159,12 +159,12 @@
       steamId: "413150",
       accent: "#7dd96b",
       tagline: "Live SMAPI Companion • Perfection Suite • Quality Item Spawner",
-      desc: "1-click official Pathoschild/SMAPI installer + direct Launch SMAPI button. God Mode, Freeze Clock, Instant Catch, Super Magnet, One-Hit Monsters, Quality Item Spawner (Normal–Iridium), Instant Grow/Machines, Auto-Pet Animals, Endgame Gear, World Unlocks & Mine Floor Jumper.",
+      desc: "Automatic official Pathoschild/SMAPI installer + direct Launch SMAPI button. God Mode, Freeze Clock, Instant Catch, Super Magnet, One-Hit Monsters, Quality Item Spawner (Normal–Iridium), Instant Grow/Machines, Auto-Pet Animals, Endgame Gear, World Unlocks & Mine Floor Jumper.",
       chips: [
         { text: "PRO: Farm & Perfection", pro: true },
         { text: "PRO: Warp & Mine Jumper", pro: true },
         { text: "Quality Item Spawner", pro: false },
-        { text: "1-Click SMAPI + Launch", pro: false }
+        { text: "Auto SMAPI + Launch", pro: false }
       ]
     }
   ];
@@ -172,11 +172,11 @@
   const SPOTLIGHTS = [
     {
       tab: "Stardew Valley — SMAPI Suite",
-      badge: "NEW IN v2.5.0 • PRO TOOL",
-      title: "1-Click SMAPI + Live Farm & Perfection Power Tools.",
+      badge: "PRO CREATIVE TOOL",
+      title: "Automatic SMAPI + Live Farm & Perfection Power Tools.",
       desc: "Skip tedious installer prompts and two-menu launches. TrainerHub installs official Pathoschild/SMAPI cleanly, adds a direct Launch SMAPI button, and connects live to your solo or private co-op farm.",
       bullets: [
-        "1-click official Pathoschild/SMAPI setup + direct Launch SMAPI button (zero extra menu hops)",
+        "Automatic official Pathoschild/SMAPI setup + direct Launch SMAPI button (zero extra menu hops)",
         "Player & QoL: God Mode, Infinite Stamina/Water, Freeze Clock, Max Luck, Super Magnet, One-Hit Monsters & Instant Catch Fishing",
         "1.6 Item Spawner with live catalog search & Quality picker (Normal / Silver / Gold / Iridium)",
         "Pro Farm & Mines: Instant Grow/Machines, Auto-Pet + Fill Silos, 36-Slot Bag, Wallet/World Unlocks, Endgame Gear & Mines 120 / Skull 100 Jumper"
@@ -192,13 +192,13 @@
     {
       tab: "Palworld — Live Pal Editor",
       badge: "PRO CREATIVE TOOL",
-      title: "1-Click UE4SS + Live Pal IV & Passive Editor.",
-      desc: "No manual DLL juggling or save corruption. One click installs official Okaetsu/RE-UE4SS (palworld-4.0.0), connects live to your solo or private co-op world, and edits your party Pals on the fly.",
+      title: "Auto UE4SS Setup + Live Pal IV & Passive Editor.",
+      desc: "No manual DLL juggling or save corruption. Installs official Okaetsu/RE-UE4SS (palworld-4.0.0) cleanly, connects live to your solo or private co-op world, and edits your party Pals on the fly.",
       bullets: [
-        "1-click official Okaetsu UE4SS installer (auto-cleans legacy xinput1_3.dll)",
+        "Automatic official Okaetsu UE4SS installer (auto-cleans legacy xinput1_3.dll)",
         "Live World QoL: 100% Capture Rate, Instant Egg Hatch, Time & ExpRate/Drop multipliers",
         "Survival & Combat: God Mode, Infinite Stamina, Zero Weight, Free Fly, Walk Speed & Item Spawner",
-        "Pro Pal Editor: Max 100/100/100 IVs, set Level (1–60) & swap 4 passives with 1-click meta presets"
+        "Pro Pal Editor: Max 100/100/100 IVs, set Level (1–60) & swap 4 passives with ready-made meta presets"
       ],
       mockTitle: "Palworld Bridge v3  •  UE4SS Connected",
       rows: [
@@ -215,8 +215,8 @@
       desc: "Read your crafted Artian weapons straight out of your MH Wilds Equipment Box and dial in all 5 reinforcement rolls — Attack, Affinity, Element, or Sharpness EX — in 3 seconds flat.",
       bullets: [
         "Direct REFramework native bridge — zero memory-offset crashes",
-        "1-Click Meta Presets: 4x Attack + 1x Sharpness, 5x Pure Attack, 4x Element EX",
-        "Live 775 Item Box + 737 Decoration / Jewel spawner & 1-click Meta Jewel Pack",
+        "Meta Presets: 4x Attack + 1x Sharpness, 5x Pure Attack, 4x Element EX",
+        "Live 775 Item Box + 737 Decoration / Jewel spawner & Meta Jewel Pack",
         "Solo/Private QoL: God Mode, Max Sharpness, Infinite Consumables & Live Monster HP"
       ],
       mockTitle: "Artian Forge  •  Connected to MH Wilds",
@@ -234,7 +234,7 @@
       desc: "Preview full community blueprints as crisp glowing 3D holograms in your world, nudge X/Y/Z and rotate in real time, flatten mountain peaks with Flatten Earth, and build instantly.",
       bullets: [
         "Interactive 3D holographic placement preview before committing pieces",
-        "1-Click Flatten Earth terrain tool for instant clean build pads",
+        "Flatten Earth terrain tool for instant clean build pads",
         "Full Path of Valheiman Ascendancy & Beyond mod suite integration",
         "Boss & Trader map pin reveal, No-Cost Build, Fly, God & Ghost"
       ],
@@ -255,7 +255,7 @@
         "BG3: Persistent equip listener activates custom armor/ring/weapon perks on equip",
         "BG3: 6 Act-Aware Build Kits (Smite Paladin, TB Monk, Gloomstalker, Storm Sorc, Throwzerker, Light Cleric)",
         "DOS2: Custom Gear Forge with 2H Life Steal/Cleave, Rune Slots & Realistic vs God-Roll Sets",
-        "1-Click Camp Buffs, Bulk Inventory Cleaner (protects Equipped & Quest items) & 1-Click SE Setup"
+        "Instant Camp Buffs, Bulk Inventory Cleaner (protects Equipped & Quest items) & Auto SE Setup"
       ],
       mockTitle: "BG3 Gear Forge  •  Script Extender v6",
       rows: [
@@ -268,13 +268,13 @@
     {
       tab: "Balatro — Deck & Joker Forge",
       badge: "PRO CREATIVE TOOL",
-      title: "Craft Viral naneinf Decks in 2 Clicks.",
-      desc: "Works on vanilla and modded Balatro with zero Steamodded dependency. Spawn exact Polychrome Red-Seal Steel Kings, duplicate Negative Blueprints, or fire 1-click viral combos.",
+      title: "Craft Viral naneinf Decks in Seconds.",
+      desc: "Works on vanilla and modded Balatro with zero Steamodded dependency. Spawn exact Polychrome Red-Seal Steel Kings, duplicate Negative Blueprints, or fire instant viral combos.",
       bullets: [
         "Live catalog of 239 items (150 Jokers plus Tarots, Planets, Spectrals & Vouchers)",
-        "1-Click Viral Combos: Baron + Mime, Triboulet + Sock & Buskin, Perkeo Observatory",
+        "Viral Combos: Baron + Mime, Triboulet + Sock & Buskin, Perkeo Observatory",
         "Exact Card Forge: pick Rank, Suit, Enhancement, Edition & Seal — or upgrade whole deck",
-        "1-Click Lovely Injector downloader & full Profile / Stake Unlocker"
+        "Automatic Lovely Injector downloader & full Profile / Stake Unlocker"
       ],
       mockTitle: "Balatro Run Builder  •  Lovely Bridge",
       rows: [
@@ -288,7 +288,7 @@
 
   // Hydrate dynamic config values
   function bindConfig() {
-    document.querySelectorAll("[data-version]").forEach(el => { el.textContent = cfg.version || "v2.5.1"; });
+    document.querySelectorAll("[data-version]").forEach(el => { el.textContent = cfg.version || "v2.5.2"; });
     document.querySelectorAll("[data-size]").forEach(el => { el.textContent = cfg.appSize || "1.5 MB"; });
     document.querySelectorAll("[data-monthly-price]").forEach(el => { el.textContent = cfg.monthlyPrice || "$4.99"; });
     document.querySelectorAll("[data-yearly-price]").forEach(el => { el.textContent = cfg.yearlyPrice || "$39.99"; });
