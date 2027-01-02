@@ -871,8 +871,7 @@ footer {
   display: block;
   width: 100%;
   aspect-ratio: 16 / 10;
-  object-fit: cover;
-  object-position: top center;
+  object-fit: contain;
   background: #0b0f17;
   border-bottom: 1px solid var(--border);
 }
